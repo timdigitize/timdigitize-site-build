@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the formula?", "acceptedAnswer": {"@type": "Answer", "text": "Seed rate (kg/ha) = plants per m\u00b2 \u00d7 TKW (g) \u00f7 100 \u00f7 (germination \u00d7 (1 \u2212 field loss)). For 300 wheat plants per m\u00b2 with a TKW of 45 g, 95% germination and 10% field loss: 300 \u00d7 45 \u00f7 100 \u00f7 0.855 \u2248 158 kg/ha."}},
+    {"@type": "Question", "name": "What field loss should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Use 5\u201310% for a good seedbed in good conditions. Use 15\u201320% when the seedbed is cloddy or dry, or when you sow late."}},
+    {"@type": "Question", "name": "Where do I find the thousand-seed weight?", "acceptedAnswer": {"@type": "Answer", "text": "It is usually printed on the seed bag or its certificate. If it isn\u0027t, count 1,000 seeds (or four lots of 250), weigh them on a kitchen scale and use that weight in grams."}}
+  ]
 }
 </script>
 </head>
@@ -286,6 +297,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>How to use the seeding rate calculator</h2>
+    <ol class="tool-guide-steps">
+<li>Enter your field area and the number of plants you want per square metre.</li><li>Enter the thousand-seed weight (TKW): the weight of 1,000 seeds in grams. It is usually on the seed bag.</li><li>Enter the germination rate from the seed label and an estimate of field loss: seeds that germinate but don&#39;t become established plants.</li><li>Read the seed rate per hectare and the total amount of seed you need for the field.</li>    </ol>
+
+    <h2>Why calculate from plants, not kilograms</h2>
+<p>Seed lots differ. The same variety can have a thousand-seed weight of 38 g one year and 48 g the next. Sowing the same kilograms per hectare both years would change your plant numbers by more than 20%. Calculating from plants per square metre keeps your plant population on target.</p><p>Germination and field loss show how many seeds actually become plants. With 95% germination and 10% field loss, only about 85 out of every 100 seeds produce a plant, so you need to sow more seed to reach your target.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What is the formula?</summary>
+        <p>Seed rate (kg/ha) = plants per m² × TKW (g) ÷ 100 ÷ (germination × (1 − field loss)). For 300 wheat plants per m² with a TKW of 45 g, 95% germination and 10% field loss: 300 × 45 ÷ 100 ÷ 0.855 ≈ 158 kg/ha.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What field loss should I use?</summary>
+        <p>Use 5–10% for a good seedbed in good conditions. Use 15–20% when the seedbed is cloddy or dry, or when you sow late.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Where do I find the thousand-seed weight?</summary>
+        <p>It is usually printed on the seed bag or its certificate. If it isn&#39;t, count 1,000 seeds (or four lots of 250), weigh them on a kitchen scale and use that weight in grams.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Ready to digitize your operation?</h2>
@@ -447,13 +484,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Quelle est la formule du d\u00e9bit par buse ?", "acceptedAnswer": {"@type": "Answer", "text": "D\u00e9bit (L/min) = dose (L/ha) \u00d7 vitesse (km/h) \u00d7 espacement des buses (m) \u00f7 600. Par exemple, 200 L/ha \u00e0 8 km/h avec des buses espac\u00e9es de 0,5 m demandent 200 \u00d7 8 \u00d7 0,5 \u00f7 600 = 1,33 L/min par buse."}},
+    {"@type": "Question", "name": "Que devient la dose si je roule plus vite ?", "acceptedAnswer": {"@type": "Answer", "text": "\u00c0 pression fixe, rouler 10% plus vite applique environ 10% de produit en moins sur chaque hectare. Un r\u00e9gulateur de d\u00e9bit corrige cela automatiquement en ajustant le d\u00e9bit quand votre vitesse change."}},
+    {"@type": "Question", "name": "\u00c0 quelle fr\u00e9quence faut-il contr\u00f4ler les buses ?", "acceptedAnswer": {"@type": "Answer", "text": "Contr\u00f4lez le d\u00e9bit au d\u00e9but de chaque saison et r\u00e9guli\u00e8rement pendant la saison. Remplacez une buse quand son d\u00e9bit d\u00e9passe de plus de 10% la valeur de sa couleur : une buse us\u00e9e pulv\u00e9rise plus que pr\u00e9vu et r\u00e9partit mal le produit."}}
+  ]
 }
 </script>
 </head>
@@ -413,6 +424,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>Comment utiliser le Calculateur de Buses</h2>
+    <ol class="tool-guide-steps">
+<li>Choisissez « Champ » pour un pulvérisateur à rampe ou « Verger » pour un atomiseur, puis choisissez l&#39;unité de dose : L/ha ou l/décare.</li><li>Saisissez votre vitesse réelle d&#39;avancement. Le compteur du tracteur se trompe souvent de 5–10%, alors mesurez-la d&#39;abord avec le Compteur de Vitesse GPS.</li><li>Pour un pulvérisateur à rampe, saisissez l&#39;espacement des buses (souvent 50 cm) ou le nombre de buses sur la rampe. Pour un atomiseur, saisissez la distance entre rangs.</li><li>Saisissez la dose indiquée sur l&#39;étiquette du produit. Le calculateur affiche le débit nécessaire par buse et pour tout le pulvérisateur, et propose une buse ISO avec son code couleur et la pression requise.</li>    </ol>
+
+    <h2>Pourquoi le débit par buse est important</h2>
+<p>Chaque buse doit délivrer une quantité précise de liquide par minute pour appliquer la bonne dose sur chaque hectare. Cette quantité dépend de trois choses : la vitesse d&#39;avancement, l&#39;espacement des buses et la dose voulue. Si l&#39;une d&#39;elles change, le débit par buse doit changer aussi.</p><p>Les buses ont un code couleur selon la norme ISO 10625, et chaque couleur donne un débit connu à 3 bar. La plupart des buses à fente fonctionnent le mieux entre 2 et 4 bar. Si la pression nécessaire sort de cette plage, passez à une buse plus petite ou plus grande au lieu de monter ou de baisser la pression. Une pression trop élevée produit des gouttes fines qui dérivent. Une pression trop basse donne une mauvaise répartition du jet.</p>
+    <h2>Questions fréquentes</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Quelle est la formule du débit par buse ?</summary>
+        <p>Débit (L/min) = dose (L/ha) × vitesse (km/h) × espacement des buses (m) ÷ 600. Par exemple, 200 L/ha à 8 km/h avec des buses espacées de 0,5 m demandent 200 × 8 × 0,5 ÷ 600 = 1,33 L/min par buse.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Que devient la dose si je roule plus vite ?</summary>
+        <p>À pression fixe, rouler 10% plus vite applique environ 10% de produit en moins sur chaque hectare. Un régulateur de débit corrige cela automatiquement en ajustant le débit quand votre vitesse change.</p>
+      </details>
+      <details class="faq-item">
+        <summary>À quelle fréquence faut-il contrôler les buses ?</summary>
+        <p>Contrôlez le débit au début de chaque saison et régulièrement pendant la saison. Remplacez une buse quand son débit dépasse de plus de 10% la valeur de sa couleur : une buse usée pulvérise plus que prévu et répartit mal le produit.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Prêt à numériser votre exploitation ?</h2>
@@ -574,13 +611,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

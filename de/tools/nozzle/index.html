@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Wie lautet die Formel f\u00fcr den Durchfluss pro D\u00fcse?", "acceptedAnswer": {"@type": "Answer", "text": "Durchfluss (L/min) = Ausbringmenge (L/ha) \u00d7 Geschwindigkeit (km/h) \u00d7 D\u00fcsenabstand (m) \u00f7 600. Beispiel: 200 L/ha bei 8 km/h und 0,5 m D\u00fcsenabstand ergeben 200 \u00d7 8 \u00d7 0,5 \u00f7 600 = 1,33 L/min pro D\u00fcse."}},
+    {"@type": "Question", "name": "Was passiert mit der Dosis, wenn ich schneller fahre?", "acceptedAnswer": {"@type": "Answer", "text": "Bei gleichbleibendem Druck bringen Sie bei 10% h\u00f6herer Geschwindigkeit etwa 10% weniger Mittel pro Hektar aus. Ein Mengenregler gleicht das automatisch aus, indem er den Durchfluss an die Geschwindigkeit anpasst."}},
+    {"@type": "Question", "name": "Wie oft sollte ich meine D\u00fcsen pr\u00fcfen?", "acceptedAnswer": {"@type": "Answer", "text": "Pr\u00fcfen Sie den Durchfluss zu Beginn jeder Saison und regelm\u00e4\u00dfig w\u00e4hrend der Saison. Tauschen Sie eine D\u00fcse aus, wenn ihr Durchfluss mehr als 10% \u00fcber dem Wert f\u00fcr ihre Farbe liegt. Eine verschlissene D\u00fcse bringt mehr aus als geplant und verteilt es ungleichm\u00e4\u00dfig."}}
+  ]
 }
 </script>
 </head>
@@ -413,6 +424,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>So verwenden Sie den Düsenrechner</h2>
+    <ol class="tool-guide-steps">
+<li>Wählen Sie „Feld“ für eine Feldspritze mit Gestänge oder „Obstanlage“ für ein Sprühgerät mit Gebläse. Wählen Sie dann die Dosiseinheit: L/ha oder l/Dekar.</li><li>Geben Sie Ihre tatsächliche Fahrgeschwindigkeit ein. Traktortachos weichen oft um 5–10% ab. Messen Sie die Geschwindigkeit deshalb zuerst mit dem GPS-Tacho.</li><li>Bei einer Feldspritze geben Sie den Düsenabstand (meist 50 cm) oder die Anzahl der Düsen am Gestänge ein. Bei einem Sprühgerät für die Obstanlage geben Sie den Reihenabstand ein.</li><li>Geben Sie die Ausbringmenge laut Produktetikett ein. Der Rechner zeigt den nötigen Durchfluss pro Düse und für die ganze Spritze. Er schlägt eine Düse nach ISO-Farbcode vor, zusammen mit dem Druck, den sie braucht.</li>    </ol>
+
+    <h2>Warum der Durchfluss pro Düse wichtig ist</h2>
+<p>Jede Düse muss pro Minute eine bestimmte Menge Flüssigkeit ausbringen, damit auf jedem Hektar die richtige Dosis landet. Diese Menge hängt von drei Dingen ab: Fahrgeschwindigkeit, Düsenabstand und gewünschte Ausbringmenge. Ändert sich eines davon, muss sich auch der Durchfluss pro Düse ändern.</p><p>Düsen sind nach ISO 10625 farbcodiert, und jede Farbe liefert bei 3 bar einen bekannten Durchfluss. Die meisten Flachstrahldüsen arbeiten am besten zwischen 2 und 4 bar. Liegt der nötige Druck außerhalb dieses Bereichs, wechseln Sie auf eine kleinere oder größere Düse, statt den Druck hoch- oder herunterzudrehen. Zu hoher Druck erzeugt feine Tropfen, die abdriften. Zu niedriger Druck ergibt ein schlechtes Spritzbild.</p>
+    <h2>Häufig gestellte Fragen</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Wie lautet die Formel für den Durchfluss pro Düse?</summary>
+        <p>Durchfluss (L/min) = Ausbringmenge (L/ha) × Geschwindigkeit (km/h) × Düsenabstand (m) ÷ 600. Beispiel: 200 L/ha bei 8 km/h und 0,5 m Düsenabstand ergeben 200 × 8 × 0,5 ÷ 600 = 1,33 L/min pro Düse.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Was passiert mit der Dosis, wenn ich schneller fahre?</summary>
+        <p>Bei gleichbleibendem Druck bringen Sie bei 10% höherer Geschwindigkeit etwa 10% weniger Mittel pro Hektar aus. Ein Mengenregler gleicht das automatisch aus, indem er den Durchfluss an die Geschwindigkeit anpasst.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Wie oft sollte ich meine Düsen prüfen?</summary>
+        <p>Prüfen Sie den Durchfluss zu Beginn jeder Saison und regelmäßig während der Saison. Tauschen Sie eine Düse aus, wenn ihr Durchfluss mehr als 10% über dem Wert für ihre Farbe liegt. Eine verschlissene Düse bringt mehr aus als geplant und verteilt es ungleichmäßig.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Bereit, Ihren Betrieb zu digitalisieren?</h2>
@@ -574,13 +611,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

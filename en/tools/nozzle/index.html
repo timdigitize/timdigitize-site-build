@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the formula for flow per nozzle?", "acceptedAnswer": {"@type": "Answer", "text": "Flow (L/min) = rate (L/ha) \u00d7 speed (km/h) \u00d7 nozzle spacing (m) \u00f7 600. For example, 200 L/ha at 8 km/h with nozzles 0.5 m apart needs 200 \u00d7 8 \u00d7 0.5 \u00f7 600 = 1.33 L/min from each nozzle."}},
+    {"@type": "Question", "name": "What happens to the dose if I drive faster?", "acceptedAnswer": {"@type": "Answer", "text": "With a fixed pressure, driving 10% faster puts about 10% less product on each hectare. A rate controller corrects this automatically by adjusting the flow as your speed changes."}},
+    {"@type": "Question", "name": "How often should I check my nozzles?", "acceptedAnswer": {"@type": "Answer", "text": "Check the flow at the start of each season and regularly during the season. Replace a nozzle when its flow is more than 10% above the value for its colour, because a worn nozzle sprays more than you planned and spreads it unevenly."}}
+  ]
 }
 </script>
 </head>
@@ -413,6 +424,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>How to use the nozzle calculator</h2>
+    <ol class="tool-guide-steps">
+<li>Choose Field for a boom sprayer or Orchard for an airblast sprayer, then pick your rate unit: L/ha or litres per decare.</li><li>Enter your real driving speed. Tractor speedometers are often 5–10% off, so measure it first with the GPS Speed Meter.</li><li>For a field sprayer, enter the nozzle spacing (usually 50 cm) or the number of nozzles on the boom. For an orchard sprayer, enter the row spacing.</li><li>Enter the application rate from the product label. The calculator shows the flow needed per nozzle and for the whole sprayer, and suggests an ISO colour-coded nozzle with the pressure it needs.</li>    </ol>
+
+    <h2>Why the flow per nozzle matters</h2>
+<p>Each nozzle has to deliver a set amount of liquid per minute to put the right dose on every hectare. That amount depends on three things: how fast you drive, how far apart the nozzles are and the rate you want. If one of them changes, the flow per nozzle has to change too.</p><p>Nozzles are colour-coded under ISO 10625, and each colour gives a known flow at 3 bar. Most flat-fan nozzles work best between 2 and 4 bar. If the pressure you need falls outside that range, change to a smaller or larger nozzle instead of turning the pressure up or down. Pressure that is too high makes fine droplets that drift. Pressure that is too low gives a poor spray pattern.</p>
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What is the formula for flow per nozzle?</summary>
+        <p>Flow (L/min) = rate (L/ha) × speed (km/h) × nozzle spacing (m) ÷ 600. For example, 200 L/ha at 8 km/h with nozzles 0.5 m apart needs 200 × 8 × 0.5 ÷ 600 = 1.33 L/min from each nozzle.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What happens to the dose if I drive faster?</summary>
+        <p>With a fixed pressure, driving 10% faster puts about 10% less product on each hectare. A rate controller corrects this automatically by adjusting the flow as your speed changes.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How often should I check my nozzles?</summary>
+        <p>Check the flow at the start of each season and regularly during the season. Replace a nozzle when its flow is more than 10% above the value for its colour, because a worn nozzle sprays more than you planned and spreads it unevenly.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Ready to digitize your operation?</h2>
@@ -574,13 +611,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

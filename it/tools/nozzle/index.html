@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Qual \u00e8 la formula della portata per ugello?", "acceptedAnswer": {"@type": "Answer", "text": "Portata (L/min) = dose (L/ha) \u00d7 velocit\u00e0 (km/h) \u00d7 spaziatura ugelli (m) \u00f7 600. Per esempio, 200 L/ha a 8 km/h con ugelli a 0,5 m richiede 200 \u00d7 8 \u00d7 0,5 \u00f7 600 = 1,33 L/min da ogni ugello."}},
+    {"@type": "Question", "name": "Cosa succede alla dose se vado pi\u00f9 veloce?", "acceptedAnswer": {"@type": "Answer", "text": "A pressione fissa, andare il 10% pi\u00f9 veloce distribuisce circa il 10% di prodotto in meno su ogni ettaro. Un regolatore di dosaggio corregge questo in automatico, adattando la portata quando cambia la velocit\u00e0."}},
+    {"@type": "Question", "name": "Ogni quanto devo controllare gli ugelli?", "acceptedAnswer": {"@type": "Answer", "text": "Controlla la portata all\u0027inizio di ogni stagione e regolarmente durante la stagione. Sostituisci un ugello quando la sua portata supera di oltre il 10% il valore del suo colore: un ugello usurato eroga pi\u00f9 del previsto e distribuisce in modo irregolare."}}
+  ]
 }
 </script>
 </head>
@@ -413,6 +424,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>Come usare il Calcolatore Ugelli</h2>
+    <ol class="tool-guide-steps">
+<li>Scegli Campo per un&#39;irroratrice a barra o Frutteto per un atomizzatore, poi scegli l&#39;unità di dose: L/ha o litri per decara.</li><li>Inserisci la tua velocità reale di avanzamento. Il cruscotto del trattore sbaglia spesso del 5–10%, quindi misurala prima con il Misuratore di Velocità GPS.</li><li>Per un&#39;irroratrice a barra, inserisci la spaziatura degli ugelli (di solito 50 cm) o il numero di ugelli sulla barra. Per un atomizzatore, inserisci la distanza tra i filari.</li><li>Inserisci la dose indicata in etichetta. Il calcolatore mostra la portata necessaria per ugello e per tutta la macchina, e consiglia un ugello secondo il codice colore ISO con la pressione di cui ha bisogno.</li>    </ol>
+
+    <h2>Perché conta la portata per ugello</h2>
+<p>Ogni ugello deve erogare una quantità fissa di liquido al minuto per dare la dose giusta su ogni ettaro. Questa quantità dipende da tre cose: la velocità, la distanza tra gli ugelli e la dose che vuoi. Se una di queste cambia, deve cambiare anche la portata per ugello.</p><p>Gli ugelli hanno un codice colore secondo la ISO 10625, e ogni colore dà una portata nota a 3 bar. La maggior parte degli ugelli a ventaglio lavora meglio tra 2 e 4 bar. Se la pressione richiesta esce da questo intervallo, passa a un ugello più piccolo o più grande invece di alzare o abbassare la pressione. Una pressione troppo alta forma gocce fini che vanno in deriva. Una pressione troppo bassa dà una cattiva distribuzione del getto.</p>
+    <h2>Domande frequenti</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Qual è la formula della portata per ugello?</summary>
+        <p>Portata (L/min) = dose (L/ha) × velocità (km/h) × spaziatura ugelli (m) ÷ 600. Per esempio, 200 L/ha a 8 km/h con ugelli a 0,5 m richiede 200 × 8 × 0,5 ÷ 600 = 1,33 L/min da ogni ugello.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Cosa succede alla dose se vado più veloce?</summary>
+        <p>A pressione fissa, andare il 10% più veloce distribuisce circa il 10% di prodotto in meno su ogni ettaro. Un regolatore di dosaggio corregge questo in automatico, adattando la portata quando cambia la velocità.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Ogni quanto devo controllare gli ugelli?</summary>
+        <p>Controlla la portata all&#39;inizio di ogni stagione e regolarmente durante la stagione. Sostituisci un ugello quando la sua portata supera di oltre il 10% il valore del suo colore: un ugello usurato eroga più del previsto e distribuisce in modo irregolare.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Pronto a digitalizzare la tua azienda?</h2>
@@ -574,13 +611,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

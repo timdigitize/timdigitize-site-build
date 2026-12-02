@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "\u00bfCu\u00e1l es la f\u00f3rmula del caudal por boquilla?", "acceptedAnswer": {"@type": "Answer", "text": "Caudal (L/min) = dosis (L/ha) \u00d7 velocidad (km/h) \u00d7 espaciado de boquillas (m) \u00f7 600. Por ejemplo, 200 L/ha a 8 km/h con boquillas a 0,5 m necesita 200 \u00d7 8 \u00d7 0,5 \u00f7 600 = 1,33 L/min en cada boquilla."}},
+    {"@type": "Question", "name": "\u00bfQu\u00e9 pasa con la dosis si avanzo m\u00e1s r\u00e1pido?", "acceptedAnswer": {"@type": "Answer", "text": "Con la presi\u00f3n fija, avanzar un 10% m\u00e1s r\u00e1pido aplica cerca de un 10% menos de producto por hect\u00e1rea. Un controlador de dosis lo corrige autom\u00e1ticamente ajustando el caudal cuando cambia la velocidad."}},
+    {"@type": "Question", "name": "\u00bfCada cu\u00e1nto debo revisar las boquillas?", "acceptedAnswer": {"@type": "Answer", "text": "Revisa el caudal al inicio de cada campa\u00f1a y con regularidad durante la campa\u00f1a. Cambia una boquilla cuando su caudal supere en m\u00e1s de un 10% el valor de su color: una boquilla desgastada pulveriza m\u00e1s de lo previsto y lo reparte de forma desigual."}}
+  ]
 }
 </script>
 </head>
@@ -413,6 +424,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>Cómo usar la Calculadora de Boquillas</h2>
+    <ol class="tool-guide-steps">
+<li>Elige Campo para un pulverizador de barras o Huerto para un atomizador y luego la unidad de dosis: L/ha o litros por decárea.</li><li>Ingresa tu velocidad real de avance. El tablero del tractor suele desviarse un 5–10%, así que mídela antes con el Medidor de Velocidad GPS.</li><li>Para un pulverizador de barras, ingresa el espaciado de boquillas (normalmente 50 cm) o la cantidad de boquillas en la barra. Para un atomizador, ingresa la distancia entre hileras.</li><li>Ingresa la dosis de la etiqueta del producto. La calculadora muestra el caudal necesario por boquilla y para todo el equipo, y recomienda una boquilla según el código de colores ISO con la presión que necesita.</li>    </ol>
+
+    <h2>Por qué importa el caudal por boquilla</h2>
+<p>Cada boquilla debe entregar una cantidad fija de líquido por minuto para aplicar la dosis correcta en cada hectárea. Esa cantidad depende de tres cosas: la velocidad de avance, la distancia entre boquillas y la dosis que quieres. Si cambia una de ellas, el caudal por boquilla también debe cambiar.</p><p>Las boquillas llevan un código de colores según ISO 10625, y cada color da un caudal conocido a 3 bar. La mayoría de las boquillas de abanico plano trabajan mejor entre 2 y 4 bar. Si la presión que necesitas queda fuera de ese rango, cambia a una boquilla más pequeña o más grande en lugar de subir o bajar la presión. Una presión demasiado alta forma gotas finas que derivan. Una presión demasiado baja da un mal patrón de pulverización.</p>
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>¿Cuál es la fórmula del caudal por boquilla?</summary>
+        <p>Caudal (L/min) = dosis (L/ha) × velocidad (km/h) × espaciado de boquillas (m) ÷ 600. Por ejemplo, 200 L/ha a 8 km/h con boquillas a 0,5 m necesita 200 × 8 × 0,5 ÷ 600 = 1,33 L/min en cada boquilla.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué pasa con la dosis si avanzo más rápido?</summary>
+        <p>Con la presión fija, avanzar un 10% más rápido aplica cerca de un 10% menos de producto por hectárea. Un controlador de dosis lo corrige automáticamente ajustando el caudal cuando cambia la velocidad.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cada cuánto debo revisar las boquillas?</summary>
+        <p>Revisa el caudal al inicio de cada campaña y con regularidad durante la campaña. Cambia una boquilla cuando su caudal supere en más de un 10% el valor de su color: una boquilla desgastada pulveriza más de lo previsto y lo reparte de forma desigual.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>¿Listo para digitalizar tu operación?</h2>
@@ -574,13 +611,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

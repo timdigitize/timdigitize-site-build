@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Wie lautet die Formel?", "acceptedAnswer": {"@type": "Answer", "text": "Saatmenge (kg/ha) = Pflanzen pro m\u00b2 \u00d7 TKG (g) \u00f7 100 \u00f7 (Keimrate \u00d7 (1 \u2212 Feldverlust)). F\u00fcr 300 Weizenpflanzen pro m\u00b2 bei einem TKG von 45 g, 95% Keimrate und 10% Feldverlust: 300 \u00d7 45 \u00f7 100 \u00f7 0,855 \u2248 158 kg/ha."}},
+    {"@type": "Question", "name": "Welchen Feldverlust sollte ich ansetzen?", "acceptedAnswer": {"@type": "Answer", "text": "Setzen Sie 5\u201310% f\u00fcr ein gutes Saatbett unter guten Bedingungen an. Setzen Sie 15\u201320% an, wenn das Saatbett grobschollig oder trocken ist oder wenn Sie sp\u00e4t s\u00e4en."}},
+    {"@type": "Question", "name": "Wo finde ich das Tausendkorngewicht?", "acceptedAnswer": {"@type": "Answer", "text": "Es steht meist auf dem Saatgutsack oder dem Zertifikat. Falls nicht, z\u00e4hlen Sie 1.000 K\u00f6rner ab (oder viermal 250), wiegen Sie sie mit einer K\u00fcchenwaage und verwenden Sie dieses Gewicht in Gramm."}}
+  ]
 }
 </script>
 </head>
@@ -286,6 +297,32 @@
   </div>
 </section>
 
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>So verwenden Sie den Saatmengenrechner</h2>
+    <ol class="tool-guide-steps">
+<li>Geben Sie Ihre Feldfläche und die gewünschte Zahl der Pflanzen pro Quadratmeter ein.</li><li>Geben Sie das Tausendkorngewicht (TKG) ein: das Gewicht von 1.000 Körnern in Gramm. Es steht meist auf dem Saatgutsack.</li><li>Geben Sie die Keimrate (Keimfähigkeit) vom Saatgutetikett und eine Schätzung des Feldverlusts ein. Feldverlust sind Körner, die keimen, aber keine etablierte Pflanze ergeben.</li><li>Lesen Sie die Saatmenge pro Hektar und die gesamte Saatgutmenge für das Feld ab.</li>    </ol>
+
+    <h2>Warum nach Pflanzen statt nach Kilogramm rechnen</h2>
+<p>Saatgutpartien sind verschieden. Dieselbe Sorte kann in einem Jahr ein Tausendkorngewicht von 38 g haben und im nächsten 48 g. Wer in beiden Jahren dieselben Kilogramm pro Hektar sät, verändert seine Pflanzenzahl um mehr als 20%. Wenn Sie nach Pflanzen pro Quadratmeter rechnen, bleibt Ihr Bestand auf Zielkurs.</p><p>Keimrate und Feldverlust zeigen, wie viele Körner tatsächlich zu Pflanzen werden. Bei 95% Keimrate und 10% Feldverlust ergeben nur etwa 85 von 100 Körnern eine Pflanze. Sie müssen also mehr säen, um Ihr Ziel zu erreichen.</p>
+    <h2>Häufig gestellte Fragen</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Wie lautet die Formel?</summary>
+        <p>Saatmenge (kg/ha) = Pflanzen pro m² × TKG (g) ÷ 100 ÷ (Keimrate × (1 − Feldverlust)). Für 300 Weizenpflanzen pro m² bei einem TKG von 45 g, 95% Keimrate und 10% Feldverlust: 300 × 45 ÷ 100 ÷ 0,855 ≈ 158 kg/ha.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Welchen Feldverlust sollte ich ansetzen?</summary>
+        <p>Setzen Sie 5–10% für ein gutes Saatbett unter guten Bedingungen an. Setzen Sie 15–20% an, wenn das Saatbett grobschollig oder trocken ist oder wenn Sie spät säen.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Wo finde ich das Tausendkorngewicht?</summary>
+        <p>Es steht meist auf dem Saatgutsack oder dem Zertifikat. Falls nicht, zählen Sie 1.000 Körner ab (oder viermal 250), wiegen Sie sie mit einer Küchenwaage und verwenden Sie dieses Gewicht in Gramm.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section cta-section">
   <div class="container">
     <h2>Bereit, Ihren Betrieb zu digitalisieren?</h2>
@@ -447,13 +484,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/calculators.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/calculators.js?v=1796202417" defer></script>
 </body>
 </html>

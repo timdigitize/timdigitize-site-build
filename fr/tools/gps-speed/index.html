@@ -43,14 +43,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1796200128">
+  <link rel="stylesheet" href="/static/css/main.css?v=1796202417">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796200128">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796200128">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796200128">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796200128">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796200128">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1796202417">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1796202417">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1796202417">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1796202417">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1796202417">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -115,6 +115,17 @@
     "name": "Tim Digitize",
     "url": "https://timdigitize.com"
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Quelle est la pr\u00e9cision du GPS d\u0027un t\u00e9l\u00e9phone pour mesurer la vitesse ?", "acceptedAnswer": {"@type": "Answer", "text": "Quand le t\u00e9l\u00e9phone voit bien le ciel et que vous roulez \u00e0 vitesse constante, la vitesse GPS est en g\u00e9n\u00e9ral juste \u00e0 quelques dixi\u00e8mes de km/h pr\u00e8s. La page affiche la pr\u00e9cision de position : vous voyez ainsi la qualit\u00e9 du signal."}},
+    {"@type": "Question", "name": "Pourquoi la page indique-t-elle un signal GPS faible ?", "acceptedAnswer": {"@type": "Answer", "text": "\u00c0 l\u0027int\u00e9rieur, sous un toit ou sur un ordinateur de bureau, il n\u0027y a pas de signal GPS d\u00e9gag\u00e9. Sortez avec un t\u00e9l\u00e9phone et attendez quelques secondes que le chiffre de pr\u00e9cision baisse."}},
+    {"@type": "Question", "name": "\u00c0 quelle fr\u00e9quence faut-il mesurer ?", "acceptedAnswer": {"@type": "Answer", "text": "Mesurez de nouveau apr\u00e8s un changement de pneus ou de pression des pneus, ou quand vous travaillez dans des conditions de sol tr\u00e8s diff\u00e9rentes. Chacun de ces changements modifie la distance parcourue par le tracteur \u00e0 chaque tour de roue."}}
+  ]
 }
 </script>
 </head>
@@ -267,6 +278,32 @@
   </div>
 </section>
 
+
+<section class="section-sm tool-guide">
+  <div class="container container-narrow">
+    <h2>Comment mesurer votre vitesse réelle</h2>
+    <ol class="tool-guide-steps">
+<li>Ouvrez cette page sur votre téléphone et autorisez l&#39;accès à la position quand le navigateur le demande.</li><li>Placez le téléphone là où il voit le ciel, par exemple sur le tableau de bord. Les ordinateurs de bureau n&#39;ont généralement pas de récepteur GPS.</li><li>Appuyez sur « Démarrer la mesure » et roulez à votre vitesse de travail habituelle en ligne droite pendant 20–30 secondes.</li><li>Comparez la vitesse moyenne avec le compteur du tracteur. Utilisez la vitesse mesurée dans le Calculateur de Buses et pour étalonner votre capteur de vitesse.</li>    </ol>
+
+    <h2>Pourquoi le compteur du tracteur se trompe souvent</h2>
+<p>La plupart des compteurs de tracteur comptent les tours de roue. L&#39;usure des pneus, leur pression et le patinage en sol meuble peuvent fausser le compteur de 5–10%, et l&#39;erreur change d&#39;une parcelle à l&#39;autre.</p><p>La dose dépend directement de la vitesse. Si le compteur indique 8 km/h alors que vous roulez en réalité à 8,8 km/h, chaque hectare reçoit environ 9% de produit en moins que prévu. Mesurer la vraie vitesse d&#39;avancement par GPS supprime cette erreur.</p>
+    <h2>Questions fréquentes</h2>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Quelle est la précision du GPS d&#39;un téléphone pour mesurer la vitesse ?</summary>
+        <p>Quand le téléphone voit bien le ciel et que vous roulez à vitesse constante, la vitesse GPS est en général juste à quelques dixièmes de km/h près. La page affiche la précision de position : vous voyez ainsi la qualité du signal.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Pourquoi la page indique-t-elle un signal GPS faible ?</summary>
+        <p>À l&#39;intérieur, sous un toit ou sur un ordinateur de bureau, il n&#39;y a pas de signal GPS dégagé. Sortez avec un téléphone et attendez quelques secondes que le chiffre de précision baisse.</p>
+      </details>
+      <details class="faq-item">
+        <summary>À quelle fréquence faut-il mesurer ?</summary>
+        <p>Mesurez de nouveau après un changement de pneus ou de pression des pneus, ou quand vous travaillez dans des conditions de sol très différentes. Chacun de ces changements modifie la distance parcourue par le tracteur à chaque tour de roue.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
 <section class="section cta-section">
   <div class="container">
@@ -429,13 +466,13 @@
     <iframe name="gate-mc-iframe" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1796200128" defer></script>
-  <script src="/static/js/mc-forms.js?v=1796200128" defer></script>
-  <script src="/static/js/wa-ref.js?v=1796200128" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1796200128" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1796200128" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1796200128" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1796200128" defer></script>
-<script src="/static/js/field-gate.js?v=1796200128" defer></script><script src="/static/js/gps-speed.js?v=1796200128" defer></script>
+  <script src="/static/js/main.js?v=1796202417" defer></script>
+  <script src="/static/js/mc-forms.js?v=1796202417" defer></script>
+  <script src="/static/js/wa-ref.js?v=1796202417" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1796202417" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1796202417" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1796202417" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1796202417" defer></script>
+<script src="/static/js/field-gate.js?v=1796202417" defer></script><script src="/static/js/gps-speed.js?v=1796202417" defer></script>
 </body>
 </html>
