@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>قرأت عبارة «خسارة تداخل من 15 إلى 25 بالمئة» في كل كتالوج. لكن كم لترًا، وكم من المال، يعني ذلك في حقولك؟ يقدم هذا المقال المعادلة ويطبقها خطوة بخطوة على مزرعة مساحتها 120 هكتارًا. تكفي ورقة وقلم.</p>
+        <p>قرأت عبارة «خسارة تداخل من 15 إلى 25 بالمئة» في كل كتالوج. لكن في دراسة شملت 21 حقلًا، كان المتوسط المقاس لذراع يُتحكم بأقسامه يدويًا 12.4%<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. فكم لترًا، وكم من المال، يعني ذلك في حقولك؟ يقدم هذا المقال المعادلة ويطبقها خطوة بخطوة على مزرعة مساحتها 120 هكتارًا. تكفي ورقة وقلم.</p>
 <h2>أين يحدث التداخل</h2>
 <p>مع التحكم اليدوي بالأقسام يُرش المبيد مرتين في ثلاثة مواضع:</p>
 <ol>
 <li><strong>الدوران عند رأس الحقل:</strong> عندما يدخل الذراع الشريط الطرفي ويخرج منه، يغلق السائق القسم متأخرًا أو يفتحه مبكرًا. كل دورة تَرُش مرتين مساحةً تساوي عرض الذراع × مسافة التأخير.</li>
-<li><strong>التداخل بين الممرات:</strong> في الممرات المتوازية لا يستطيع السائق الحفاظ على المسار بدقة؛ فيبقى تداخل من 30 إلى 80 cm بين الممرات. هذه الخسارة الصامتة تغطي الحقل كله.</li>
-<li><strong>القطع ذات الشكل الإسفيني:</strong> في الحقول غير المستطيلة تضيق الممرات الأخيرة؛ فيقع جزء من الذراع على أرض مرشوشة أو على قطعة الجار.</li>
+<li><strong>التداخل بين الممرات:</strong> في الممرات المتوازية لا يستطيع السائق الحفاظ على المسار بدقة؛ فيبقى تداخل بين الممرات. وتقدّره جامعة ولاية كانساس بنحو 10% من عرض العمل عند القيادة دون توجيه، وبنحو 5% لدى السائق الجيد<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. هذه الخسارة الصامتة تغطي الحقل كله.</li>
+<li><strong>القطع ذات الشكل الإسفيني:</strong> في الحقول غير المستطيلة تضيق الممرات الأخيرة؛ فيقع جزء من الذراع على أرض مرشوشة أو على قطعة الجار<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>التوجيه يزيل البند الثاني؛ والتحكم التلقائي بالأقسام يزيل البندين الأول والثالث.</p>
+<p>التوجيه يقلل البند الثاني؛ والتحكم التلقائي بالأقسام يقلل البندين الأول والثالث.</p>
 <h2>المعادلة</h2>
 <p>نحسب البنود الثلاثة كلًّا على حدة ثم نجمعها. البيانات التي تحتاجها:</p>
 <ul>
 <li><strong>A:</strong> مساحة الحقل (هكتار)</li>
 <li><strong>B:</strong> عرض الذراع (م)</li>
 <li><strong>L:</strong> متوسط طول الممر (م)</li>
-<li><strong>g:</strong> التداخل في كل ممر (م)، عادةً 0.5 م عند القيادة دون GPS</li>
-<li><strong>d:</strong> مسافة التأخير عند الدوران (م)، عادةً 3 م مع التشغيل اليدوي</li>
-<li><strong>k:</strong> نسبة الأشكال الإسفينية/غير المنتظمة، 2 بالمئة في الحقول المستطيلة، ومن 6 إلى 10 بالمئة في الحقول غير المنتظمة</li>
+<li><strong>g:</strong> التداخل في كل ممر (م)؛ أخذنا في المثال 0.5 م. قاعدة 5% تعطي 1.2 م لذراع عرضه 24 م، أي إن هذه قيمة متحفظة</li>
+<li><strong>d:</strong> مسافة التأخير عند الدوران (م)؛ أخذنا في المثال 3 م، أي تأخيرًا بنحو ثانية واحدة عند سرعة 10 كم/ساعة</li>
+<li><strong>k:</strong> نسبة الأشكال الإسفينية/غير المنتظمة؛ افتراضنا هو 2 بالمئة في الحقول المستطيلة، ومن 6 إلى 10 بالمئة في الحقول غير المنتظمة؛ غيّرها بما يناسب حقلك</li>
 </ul>
 <p><strong>1. تداخل الممرات (هكتار):</strong> عدد الممرات ≈ (A × 10,000) / (B × L). كل ممر يُرش مرتين على مساحة g × L م².<br />
 الخسارة₁ = الممرات × g × L / 10,000 = A × g / B</p>
@@ -282,9 +282,10 @@
 <strong>الخسارة₂</strong> = 120 × 6 / 400 = <strong>1.8 هكتار</strong><br />
 <strong>الخسارة₃</strong> = 120 × 0.05 = <strong>6.0 هكتار</strong></p>
 <p>المجموع = 10.3 هكتار، أي إن <strong>8.6 بالمئة</strong> من مساحة التطبيق الموسمية تُرش مرتين. قد يبدو ذلك متواضعًا، لكن مع ثلاث معاملات في الموسم (مبيد أعشاب، مبيد فطريات، مبيد حشرات) يصبح 31 هكتارًا من المبيدات المهدرة.</p>
-<p>بتكلفة مبيدات تبلغ 40 € للهكتار: 31 × 40 = <strong>1,240 € سنويًا</strong>، قبل احتساب السمية النباتية على الأشرطة المرشوشة مرتين والديزل الإضافي.</p>
-<p>في المزارع التي تكثر فيها القطع غير المنتظمة، ترفع القيمتان k = 10 بالمئة وg = 0.8 م الحسابَ نفسه إلى 14 بالمئة، ومن هنا تأتي أرقام الكتالوجات.</p>
-<h2>أي تقنية تزيل أي بند؟</h2>
+<p>بتكلفة مبيدات تبلغ 40 € للهكتار: 31 × 40 = <strong>1,240 € سنويًا</strong>، قبل احتساب الديزل الإضافي والضرر الذي قد تلحقه الجرعة المضاعفة من بعض المبيدات بالنبات<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</p>
+<p>في المزارع التي تكثر فيها القطع غير المنتظمة، ترفع القيمتان k = 10 بالمئة وg = 0.8 م الحسابَ نفسه إلى نحو 15 بالمئة.</p>
+<h2>أي تقنية تقلل أي بند؟</h2>
+<p>القيم في الجدول ليست قياسات، بل افتراضات وضعناها للحساب. قيمة 0.3 م للتوجيه هي الطرف الأفضل من النطاق 0.30–0.38 م الذي تذكره جامعة ولاية كانساس للتصحيح المجاني عبر الأقمار الصناعية<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup>؛ وإذا أخذت 0.38 م ينخفض توفير التوجيه إلى نحو 70 € سنويًا.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@
 <tbody>
 <tr>
 <td>تداخل الممرات</td>
-<td>g من 0.5 ← 0.15 م: <strong>انخفاض 70%</strong></td>
+<td>g من 0.5 ← 0.3 م: <strong>انخفاض 40%</strong></td>
 <td>نفس الشيء</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@
 </table>
 <p>بالنسبة للمزرعة في المثال:</p>
 <ul>
-<li>مع <a href="/ar/products/nova-2n/">Nova 2N</a> تنخفض الخسارة من 10.3 إلى 8.5 هكتار (نحو 220 € سنويًا)</li>
-<li>مع <a href="/ar/products/nova-200/">Nova 200</a> تنخفض الخسارة من 10.3 إلى 1.8 هكتار (نحو <strong>1,020 €</strong> سنويًا)</li>
+<li>مع <a href="/ar/products/nova-2n/">Nova 2N</a> تنخفض الخسارة من 10.3 إلى 9.3 هكتار (توفير نحو 120 € سنويًا)</li>
+<li>مع <a href="/ar/products/nova-200/">Nova 200</a> تنخفض الخسارة من 10.3 إلى 2.6 هكتار (توفير نحو 930 € سنويًا). هذا هو الحد الأعلى، حين يعمل كل شيء كما افترضنا</li>
 </ul>
-<p>إذن يسترد التحكم التلقائي بالأقسام تكلفته خلال بضعة مواسم في هذه المزرعة، وأسرع مع الأذرع الأعرض من 24 م ومع الأراضي الأكثر عدم انتظام، وأسرع بكثير حيث تكون تكلفة المبيدات للهكتار أعلى مما في هذا المثال المتحفظ.</p>
+<p>قد تكون النتيجة في الحقل أقل. ففي دراسة الـ21 حقلًا خفّض التحكم التلقائي بالأقسام الرش الزائد إلى النصف<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. وبالنسبة نفسها يبلغ توفير هذه المزرعة نحو <strong>620 €</strong> سنويًا؛ والأسلم أن تبني خطتك على هذا الرقم.</p>
+<p>لمعرفة مدة استرداد التكلفة، اقسم سعر النظام على توفيرك السنوي. تقصر المدة مع الذراع العريض وتطول في المساحات الصغيرة. في حساب أمريكي يعود إلى عام 2006، خسرت مزرعة مساحتها 243 هكتارًا، وجاءت نقطة التعادل بين 486 و729 هكتارًا<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. وقد تغيرت الأسعار منذ ذلك الحين؛ فاحسب بأرقامك أنت.</p>
 <h2>كيف تجد أرقامك الخاصة</h2>
 <ul>
 <li><strong>عرض الذراع وطول الممر:</strong> من الآلة ومن سجل الحقل.</li>
-<li><strong>التداخل (g):</strong> قِس بشريط القياس المسافة بين آثار العجلات لممرين؛ من 0.4 إلى 0.8 م أمر طبيعي دون GPS.</li>
+<li><strong>التداخل (g):</strong> قِس بشريط القياس عرض المنطقة التي يتداخل فيها الشريطان المرشوشان في ممرين متجاورين؛ وخذ متوسط عدة ممرات.</li>
 <li><strong>التأخير (d):</strong> ضع علامة حيث تغلق القسم عند رأس الحقل وحيث ينتهي الشريط الطرفي فعلًا؛ المسافة بينهما.</li>
 <li><strong>تصريف الفوهة والمعدل المستهدف:</strong> ضبط المعدل الصحيح شرط مسبق لأي حساب للخسارة؛ تحقق منه باستخدام <a href="/ar/tools/nozzle/">حاسبة الفوهات</a>.</li>
-<li><strong>المساحة المغطاة المسجلة:</strong> تعرض حواسيب Nova المساحة المغطاة الحقيقية عند انتهاء العمل. الفرق بينها وبين مساحة الحقل المسجلة هو نسبة التداخل الحقيقية لديك. ويُبلغ <a href="/ar/products/tim-app/">TIM APP</a> عن هذا الفرق في كل عمل.</li>
+<li><strong>المساحة المغطاة المسجلة:</strong> تعرض حواسيب Nova إجمالي المساحة المرشوشة عند انتهاء العمل. قارنها بحدود الحقل المقاسة لا بالمساحة المسجلة في سند الملكية؛ فالفرق بينهما يبيّن مقدار التداخل لديك. ويُبلغ <a href="/ar/products/tim-app/">TIM APP</a> عن هذا الفرق في كل عمل.</li>
 </ul>
 <p>شرحنا كيف يعمل التحكم التلقائي بالأقسام في <a href="/ar/blog/auto-section-control-savings/">هذا المقال</a>. أما إمكانية تركيبه على رشاشك فيتناولها <a href="/ar/blog/sprayer-gps-retrofit/">دليل التركيب اللاحق لـ GPS</a>.</p>
+<h2>المصادر</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

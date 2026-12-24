@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>В каждом каталоге вы читали про «15–25 процентов потерь на перекрытии». Но сколько это литров и сколько денег на ваших полях? В этой статье — формула и пошаговый расчёт на примере хозяйства в 120 гектаров. Хватит ручки и бумаги.</p>
+        <p>В каждом каталоге вы читали про «15–25 процентов потерь на перекрытии». А в исследовании на 21 поле среднее значение, измеренное у штанги с ручным управлением секциями, составило 12,4 процента<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Но сколько это литров и сколько денег на ваших полях? В этой статье — формула и пошаговый расчёт на примере хозяйства в 120 гектаров. Хватит ручки и бумаги.</p>
 <h2>Где возникает перекрытие</h2>
 <p>При ручном управлении секциями препарат вносится дважды в трёх местах:</p>
 <ol>
 <li><strong>Развороты на краю поля:</strong> когда штанга въезжает на разворотную полосу и выезжает с неё, оператор поздно закрывает секцию или рано её открывает. На каждом развороте дважды обрабатывается площадь ширина штанги × дистанция задержки.</li>
-<li><strong>Перекрытие между проходами:</strong> на параллельных проходах водитель не может точно держать след; между проходами остаётся перекрытие от 30 до 80 см. Эта незаметная потеря распространяется на всё поле.</li>
-<li><strong>Клиновидные участки:</strong> на непрямоугольных полях последние проходы сужаются; часть штанги попадает на уже обработанную землю или на соседний участок.</li>
+<li><strong>Перекрытие между проходами:</strong> на параллельных проходах водитель не может точно держать след; между проходами остаётся перекрытие. Университет штата Канзас принимает его равным примерно 10 процентам рабочей ширины при работе без системы вождения и 5 процентам у хорошего водителя<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. Эта незаметная потеря распространяется на всё поле.</li>
+<li><strong>Клиновидные участки:</strong> на непрямоугольных полях последние проходы сужаются; часть штанги попадает на уже обработанную землю или на соседний участок<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>Параллельное вождение устраняет пункт два; автоматическое управление секциями устраняет пункты один и три.</p>
+<p>Параллельное вождение уменьшает пункт два; автоматическое управление секциями уменьшает пункты один и три.</p>
 <h2>Формула</h2>
 <p>Считаем три пункта по отдельности и складываем. Нужные данные:</p>
 <ul>
 <li><strong>A:</strong> площадь поля (га)</li>
 <li><strong>B:</strong> ширина штанги (м)</li>
 <li><strong>L:</strong> средняя длина прохода (м)</li>
-<li><strong>g:</strong> перекрытие на проход (м), обычно 0,5 м при работе без GPS</li>
-<li><strong>d:</strong> дистанция задержки на развороте (м), обычно 3 м при ручном переключении</li>
-<li><strong>k:</strong> доля клиньев/неровностей, 2 процента на прямоугольных полях, от 6 до 10 процентов на полях неправильной формы</li>
+<li><strong>g:</strong> перекрытие на проход (м); в примере мы взяли 0,5 м. Правило 5 процентов даёт на штанге 24 м 1,2 м, так что это осторожное значение</li>
+<li><strong>d:</strong> дистанция задержки на развороте (м); в примере мы взяли 3 м, при 10 км/ч это задержка примерно в 1 секунду</li>
+<li><strong>k:</strong> доля клиньев/неровностей; по нашему допущению, 2 процента на прямоугольных полях и от 6 до 10 процентов на полях неправильной формы; подставьте значение для своего поля</li>
 </ul>
 <p><strong>1. Перекрытие проходов (га):</strong> число проходов ≈ (A × 10 000) / (B × L). Каждый проход дважды обрабатывает g × L м².<br />
 Потери₁ = проходы × g × L / 10 000 = A × g / B</p>
@@ -282,9 +282,10 @@
 <strong>Потери₂</strong> = 120 × 6 / 400 = <strong>1,8 га</strong><br />
 <strong>Потери₃</strong> = 120 × 0,05 = <strong>6,0 га</strong></p>
 <p>Итого 10,3 га, то есть <strong>8,6 процента</strong> площади обработок за сезон опрыскивается дважды. Это может показаться немного, но при трёх обработках за сезон (гербицид, фунгицид, инсектицид) это 31 гектар впустую израсходованных СЗР.</p>
-<p>При стоимости препаратов 40 € на гектар: 31 × 40 = <strong>1 240 € в год</strong>, и это без учёта фитотоксичности на дважды обработанных полосах и лишнего дизельного топлива.</p>
-<p>В хозяйствах с большим количеством участков неправильной формы k = 10 процентов и g = 0,8 м доводят тот же расчёт до 14 процентов — отсюда и цифры из каталогов.</p>
-<h2>Какая технология устраняет какой пункт?</h2>
+<p>При стоимости препаратов 40 € на гектар: 31 × 40 = <strong>1 240 € в год</strong>, и это без учёта лишнего дизельного топлива и вреда, который двойная доза некоторых препаратов может нанести культуре<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</p>
+<p>В хозяйствах с большим количеством участков неправильной формы k = 10 процентов и g = 0,8 м доводят тот же расчёт примерно до 15 процентов.</p>
+<h2>Какая технология уменьшает какой пункт?</h2>
+<p>Значения в таблице — не измерения, а допущения, принятые для расчёта. Для параллельного вождения 0,3 м — это лучший край диапазона 0,30–0,38 м, который Университет штата Канзас приводит для бесплатной спутниковой коррекции<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup>; если взять 0,38 м, экономия от параллельного вождения снизится примерно до 70 € в год.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@
 <tbody>
 <tr>
 <td>Перекрытие проходов</td>
-<td>g 0,5 → 0,15 м: <strong>меньше на 70%</strong></td>
+<td>g 0,5 → 0,3 м: <strong>меньше на 40%</strong></td>
 <td>так же</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@
 </table>
 <p>Для хозяйства из примера:</p>
 <ul>
-<li>С <a href="/ru/products/nova-2n/">Nova 2N</a> потери снижаются с 10,3 до 8,5 га (около 220 € в год)</li>
-<li>С <a href="/ru/products/nova-200/">Nova 200</a> потери снижаются с 10,3 до 1,8 га (около <strong>1 020 €</strong> в год)</li>
+<li>С <a href="/ru/products/nova-2n/">Nova 2N</a> потери снижаются с 10,3 до 9,3 га (экономия около 120 € в год)</li>
+<li>С <a href="/ru/products/nova-200/">Nova 200</a> потери снижаются с 10,3 до 2,6 га (экономия около 930 € в год). Это верхний предел, когда всё работает так, как мы предположили</li>
 </ul>
-<p>Таким образом, автоматическое управление секциями окупается в этом хозяйстве за несколько сезонов — быстрее на штангах шире 24 м и на землях более неправильной формы и гораздо быстрее там, где затраты на СЗР на гектар выше, чем в этом консервативном примере.</p>
+<p>В поле результат может быть ниже. В исследовании на 21 поле автоматическое управление секциями сократило избыточное внесение вдвое<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. При том же соотношении экономия этого хозяйства составит около <strong>620 €</strong> в год; планировать, опираясь на эту цифру, надёжнее.</p>
+<p>Чтобы найти срок окупаемости, разделите цену системы на свою годовую экономию. На широкой штанге срок короче, на малой площади длиннее. В американском расчёте 2006 года хозяйство в 243 гектара осталось в убытке, а точка безубыточности оказалась между 486 и 729 гектарами<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. С тех пор цены изменились; считайте на своих цифрах.</p>
 <h2>Как найти свои цифры</h2>
 <ul>
 <li><strong>Ширина штанги и длина прохода:</strong> из данных машины и учёта полей.</li>
-<li><strong>Перекрытие (g):</strong> измерьте рулеткой расстояние между колеями двух проходов; без GPS нормально от 0,4 до 0,8 м.</li>
+<li><strong>Перекрытие (g):</strong> измерьте рулеткой, насколько перекрываются следы опрыскивания соседних проходов; возьмите среднее по нескольким проходам.</li>
 <li><strong>Задержка (d):</strong> отметьте, где вы закрываете секцию на разворотной полосе и где на самом деле заканчивается краевая полоса; расстояние между ними.</li>
 <li><strong>Расход форсунки и целевая норма:</strong> выход на правильную норму — предварительное условие любого расчёта потерь; проверьте её в <a href="/ru/tools/nozzle/">калькуляторе форсунок</a>.</li>
-<li><strong>Записанная обработанная площадь:</strong> компьютеры Nova по окончании работы показывают реальную обработанную площадь. Разница с учётной площадью поля — ваша истинная доля перекрытия. <a href="/ru/products/tim-app/">TIM APP</a> показывает эту разницу по каждой работе.</li>
+<li><strong>Записанная обработанная площадь:</strong> компьютеры Nova по окончании работы показывают общую обработанную площадь. Сравнивайте её не с учётной площадью поля, а с измеренной границей поля; разница покажет ваше перекрытие. <a href="/ru/products/tim-app/">TIM APP</a> показывает эту разницу по каждой работе.</li>
 </ul>
 <p>Как работает автоматическое управление секциями, мы объяснили в <a href="/ru/blog/auto-section-control-savings/">этой статье</a>. Можно ли установить его на ваш опрыскиватель, рассказано в <a href="/ru/blog/sprayer-gps-retrofit/">руководстве по дооснащению GPS</a>.</p>
+<h2>Источники</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

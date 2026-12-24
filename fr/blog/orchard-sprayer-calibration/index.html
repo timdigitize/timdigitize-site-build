@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/orchard-sprayer-calibration/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -251,35 +251,35 @@
         <p>Un pulvérisateur grandes cultures vise une surface plane : la rampe avance parallèlement au sol et chaque buse couvre la bande qui se trouve devant elle. Dans un verger, la cible est un mur vertical : la rangée d'arbres. L'air du ventilateur porte la bouillie dans les feuilles, les buses sont orientées sur le côté et vers le haut, et chaque goutte qui passe au-dessus ou en dessous du feuillage est perdue. C'est pourquoi un pulvérisateur à jet d'air se règle selon une autre logique qu'un pulvérisateur grandes cultures.</p>
 <p>Cet article détaille pas à pas le réglage d'un pulvérisateur de verger (atomiseur à jet d'air) : le calcul de la dose, le débit des buses, la répartition des buses et l'air du ventilateur.</p>
 <h2>Raisonner la dose par arbre : le volume de la rangée d'arbres</h2>
-<p>Une jeune plantation et un verger de pommiers adulte sur le même hectare n'ont pas besoin de la même quantité de produit. Leur surface foliaire est très différente. La méthode courante pour en tenir compte est le <strong>volume de la rangée d'arbres</strong> :</p>
+<p>Une jeune plantation et un verger de pommiers adulte sur le même hectare n'ont pas besoin de la même quantité de produit. Leur surface foliaire est très différente. La méthode courante pour en tenir compte est le <strong>volume de la rangée d'arbres</strong><sup id="fnref:wsu"><a class="footnote-ref" href="#fn:wsu">1</a></sup> :</p>
 <p><strong>Volume de la rangée d'arbres (m³/ha) = Hauteur des arbres (m) × Largeur du feuillage (m) × 10 000 ÷ Écartement des rangs (m)</strong></p>
 <p>Exemple : arbres de 3 m de haut, feuillage de 2 m de large, rangs espacés de 4 m → 3 × 2 × 10 000 ÷ 4 = <strong>15 000 m³/ha</strong>.</p>
 <p>Certaines étiquettes de produits et certains conseillers donnent la dose par volume : « tant pour 1 000 m³ de volume d'arbres ». Si votre étiquette donne une telle valeur, ce calcul la transforme en volume de bouillie par hectare. Par exemple, si 50 litres pour 1 000 m³ sont recommandés : 15 × 50 = <strong>750 l/ha</strong>. Ce chiffre ne fait qu'illustrer le calcul ; votre propre dose doit toujours venir de l'étiquette et de votre technicien agronome local.</p>
-<p>Recalculez le volume de la rangée d'arbres à chaque saison. Le feuillage diminue après la taille et grossit jusqu'au milieu de l'été, si bien qu'une valeur fixe en l/ha peut être trop élevée au printemps et trop faible en été.</p>
+<p>Recalculez le volume de la rangée d'arbres à chaque saison, et refaites l'étalonnage en début et en milieu de saison<sup id="fnref:bc"><a class="footnote-ref" href="#fn:bc">2</a></sup>. Le feuillage diminue après la taille et grossit jusqu'au milieu de l'été, si bien qu'une valeur fixe en l/ha peut être trop élevée au printemps et trop faible en été.</p>
 <h2>Calculer le débit des buses</h2>
-<p>Un pulvérisateur à jet d'air traite deux demi-rangs par passage, la largeur de travail d'un passage est donc égale à l'écartement des rangs. Le débit total et le débit par buse sont :</p>
+<p>Un pulvérisateur à jet d'air traite deux demi-rangs par passage, la largeur de travail d'un passage est donc égale à l'écartement des rangs. Le débit total et le débit par buse sont<sup id="fnref:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup> :</p>
 <p><strong>Débit total (l/min) = Dose (l/ha) × Vitesse (km/h) × Écartement des rangs (m) ÷ 600</strong></p>
 <p><strong>Débit par buse (l/min) = Débit total ÷ Nombre de buses ouvertes (des deux côtés ensemble)</strong></p>
 <p>Exemple : 750 l/ha, 6 km/h, 4 m d'écartement entre rangs → 750 × 6 × 4 ÷ 600 = <strong>30 l/min</strong> au total. Avec 6 buses ouvertes de chaque côté, il y a 12 buses : 30 ÷ 12 = <strong>2,5 l/min</strong> par buse.</p>
-<p>Le <a href="/fr/tools/nozzle/">Calculateur de Buses</a> trouve la buse et la pression pour ce débit. Prenez la vitesse d'une mesure réelle, pas du tableau de bord du tracteur : le <a href="/fr/tools/gps-speed/">Compteur de Vitesse GPS</a> affiche votre vraie vitesse d'avancement sur votre téléphone. Dans la plupart des vergers, une vitesse régulière de 5–8 km/h est un bon point de départ, à la fois pour la couverture et pour laisser l'air du ventilateur pénétrer dans l'arbre.</p>
+<p>Le <a href="/fr/tools/nozzle/">Calculateur de Buses</a> trouve la buse et la pression pour ce débit. Prenez la vitesse d'une mesure réelle, pas du tableau de bord du tracteur : le <a href="/fr/tools/gps-speed/">Compteur de Vitesse GPS</a> affiche votre vraie vitesse d'avancement sur votre téléphone. Dans certains essais, les meilleurs résultats ont été obtenus à environ 4–6,5 km/h<sup id="fnref:ozkan539"><a class="footnote-ref" href="#fn:ozkan539">4</a></sup> ; vérifiez la vitesse dans votre propre verger avec du papier hydrosensible.</p>
 <h2>Ouvrir et répartir les buses selon l'arbre</h2>
-<p>L'arc de buses d'un pulvérisateur à jet d'air couvre généralement une zone plus large que l'arbre. C'est l'étape de réglage qui fait le plus économiser :</p>
+<p>L'arc de buses d'un pulvérisateur à jet d'air couvre généralement une zone plus large que l'arbre. Fermer les buses qui ne visent pas l'arbre évite de gaspiller du produit<sup id="fnref:deveau"><a class="footnote-ref" href="#fn:deveau">5</a></sup> :</p>
 <ul>
 <li><strong>Fermez les buses qui visent au-dessus de l'arbre.</strong> Si le feuillage s'arrête à 3 m, une buse orientée plus haut pulvérise le ciel.</li>
 <li><strong>Fermez les buses qui visent sous le tronc.</strong> Si le feuillage commence à 60 cm du sol, la buse la plus basse pulvérise la terre.</li>
-<li><strong>Placez le débit là où le feuillage est dense.</strong> Une pratique courante consiste à envoyer environ deux tiers du volume total dans la moitié supérieure de l'arbre, car les feuilles y sont les plus denses et l'air s'affaiblit en montant. Pour cela, montez des buses plus grosses en haut et plus petites en bas.</li>
+<li><strong>Placez le débit là où le feuillage est dense.</strong> Une ancienne règle consiste à envoyer deux tiers du volume dans la moitié supérieure de l'arbre. Elle peut convenir aux grands arbres à large feuillage ; dans les vergers étroits et denses, une répartition égale peut suffire<sup id="fnref2:deveau"><a class="footnote-ref" href="#fn:deveau">5</a></sup>. Réglez la répartition en montant des buses de calibres différents et contrôlez-la avec du papier hydrosensible.</li>
 </ul>
 <p>N'oubliez pas de retirer les buses fermées du « nombre de buses ouvertes » dans le calcul du débit.</p>
 <h2>Régler l'air du ventilateur</h2>
-<p>Le rôle de l'air du ventilateur est de porter les gouttes jusqu'aux feuilles, pas de les souffler à travers l'arbre et de l'autre côté. L'objectif est de remplacer l'air à l'intérieur du feuillage par de l'air chargé de bouillie.</p>
+<p>Le rôle de l'air du ventilateur est de porter les gouttes jusqu'aux feuilles, pas de les souffler à travers l'arbre et de l'autre côté. L'objectif est de remplacer l'air à l'intérieur du feuillage par de l'air chargé de bouillie<sup id="fnref2:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup>.</p>
 <ul>
 <li><strong>Trop d'air</strong> fouette les feuilles, les gouttes ressortent par l'arrière de l'arbre et la dérive augmente. C'est fréquent sur les jeunes arbres et les feuillages clairsemés.</li>
 <li><strong>Trop peu d'air</strong> laisse l'intérieur et le haut de l'arbre sans traitement.</li>
 </ul>
-<p>Pour un contrôle pratique, utilisez du papier hydrosensible : accrochez quelques cartes à l'extérieur, à l'intérieur et en haut du feuillage, faites un passage à l'eau claire et comparez les taches. Si l'intérieur reste vierge, augmentez l'air ou ralentissez. Si les cartes du rang suivant sont mouillées elles aussi, il y a trop d'air.</p>
-<p>Par vent et aux heures chaudes, l'air du ventilateur aggrave la dérive. Avant de sortir, vérifiez le vent, la température et l'humidité avec l'outil <a href="/fr/tools/spray-weather/">Météo de Pulvérisation</a>.</p>
+<p>Pour un contrôle pratique, utilisez du papier hydrosensible<sup id="fnref:pnw749"><a class="footnote-ref" href="#fn:pnw749">6</a></sup> : accrochez quelques cartes à l'extérieur, à l'intérieur et en haut du feuillage, faites un passage à l'eau claire et comparez les taches. Si l'intérieur reste vierge, augmentez l'air ou ralentissez. Si les cartes du rang suivant sont mouillées elles aussi, il y a trop d'air.</p>
+<p>Le vent, une température élevée et une faible humidité augmentent le risque de dérive ; un excès d'air du ventilateur l'aggrave encore<sup id="fnref2:ozkan539"><a class="footnote-ref" href="#fn:ozkan539">4</a></sup>. Avant de sortir, vérifiez le vent, la température et l'humidité avec l'outil <a href="/fr/tools/spray-weather/">Météo de Pulvérisation</a>.</p>
 <h2>Confirmer par le test du seau</h2>
-<p>Aussi bon que soit le calcul, c'est la mesure qui a le dernier mot. Faites fonctionner le circuit à la pression de travail réelle, fixez des tuyaux sur les pastilles des buses et recueillez dans un verre doseur le débit de plusieurs buses de chaque côté pendant <strong>exactement 1 minute</strong>. Si votre mesure s'écarte de plus de <strong>5 %</strong> de l'objectif, la buse ou la pression doit être réglée. Pour le détail du test du seau, consultez notre guide <a href="/fr/blog/sprayer-calibration-guide/">Étalonnage du pulvérisateur</a>.</p>
+<p>Aussi bon que soit le calcul, c'est la mesure qui a le dernier mot. Faites fonctionner le circuit à la pression de travail réelle, fixez des tuyaux sur les pastilles des buses et recueillez dans un verre doseur le débit de chaque buse pendant <strong>exactement 1 minute</strong>. Nettoyez toute buse qui s'écarte de <strong>plus de 10 %</strong> de la valeur attendue et remplacez-la si l'écart persiste<sup id="fnref2:pnw749"><a class="footnote-ref" href="#fn:pnw749">6</a></sup>. Si le débit total s'écarte de <strong>plus de 5 %</strong> de l'objectif, ajustez la pression, la vitesse ou le calibre des buses<sup id="fnref3:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup>. Pour le détail du test du seau, consultez notre guide <a href="/fr/blog/sprayer-calibration-guide/">Étalonnage du pulvérisateur</a>.</p>
 <h2>Tenir la dose en bout de rang et quand la vitesse change</h2>
 <p>Un pulvérisateur à jet d'air réglé à la main ne donne la bonne dose qu'à la vitesse pour laquelle il a été réglé. La vitesse baisse en montée et augmente sur le plat, et la dose dérive avec elle. En bout de rang, pendant que la machine ralentit, les buses continuent à débiter autant et cet endroit reçoit trop de produit.</p>
 <p>Un régulateur de débit résout ce problème. Le <a href="/fr/products/nova-110/">Nova 110</a> est un ordinateur de pulvérisation conçu pour les pulvérisateurs de vergers et de vignes :</p>
@@ -291,6 +291,30 @@
 </ul>
 <p>Un cran plus loin, le <a href="/fr/products/nova-210/">Nova 210</a> enregistre le contour du verger par GNSS, ouvre et ferme seul 2 ou 4 tronçons d'après la carte de parcelle et la position GPS, et assure le guidage A–B le long des rangs d'arbres.</p>
 <p>Les deux s'installent sur votre pulvérisateur existant. Le test du seau reste le contrôle de saison, et l'ordinateur prend en charge la maîtrise quotidienne de la dose.</p>
+<h2>Sources</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:wsu">
+<p>Washington State University Extension. Tree Row Volume. <a href="https://content.libraries.wsu.edu/digital/api/collection/ext/id/14675/download">content.libraries.wsu.edu</a>&#160;<a class="footnote-backref" href="#fnref:wsu" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:bc">
+<p>Sapsford, K. (2021). Calibrating Airblast Sprayers. Government of British Columbia. <a href="https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/bc_factsheet_-_airblast_sprayer_calibration.pdf">gov.bc.ca</a>&#160;<a class="footnote-backref" href="#fnref:bc" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:ozkan537">
+<p>Ozkan, H. E. (2021). Calibration of Orchard and Vineyard Sprayers (FABE-537). Ohio State University Extension. <a href="https://cfaes.osu.edu/fact-sheet/calibration-orchard-and-vinyard-sprayers">cfaes.osu.edu</a>&#160;<a class="footnote-backref" href="#fnref:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:ozkan539">
+<p>Ozkan, H. E. Best Practices for Effective Spraying in Orchards and Vineyards (FABE-539). Ohio State University Extension. <a href="https://ohiograpeweb.cfaes.ohio-state.edu/sites/grapeweb/files/imce/pdf_factsheets/FABE-539-Best_Practices_Orchard_Vineyard_Spraying.pdf">PDF</a>&#160;<a class="footnote-backref" href="#fnref:ozkan539" title="Jump back to footnote 4 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:ozkan539" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:deveau">
+<p>Deveau, J. Airblast Nozzles: Distributing Flow. Sprayers 101. <a href="https://sprayers101.com/airblast-nozzle-distribution/">sprayers101.com</a>&#160;<a class="footnote-backref" href="#fnref:deveau" title="Jump back to footnote 5 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:deveau" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:pnw749">
+<p>Hoheisel, G. A. et al. (2020). Six Steps to Calibrate and Optimize Airblast Sprayers for Orchards and Vineyards (PNW749). Pacific Northwest Extension. <a href="https://viticulture.uga.edu/files/2025/04/PNW749_Six-Steps-to-Calibrate-and-Optimize-Airblast-Sprayers-for-Orchards-and-Vineyards.pdf">PDF</a>&#160;<a class="footnote-backref" href="#fnref:pnw749" title="Jump back to footnote 6 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:pnw749" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -479,12 +503,12 @@
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>In ogni catalogo hai letto «dal 15 al 25 percento di perdite da sovrapposizione». Ma quanti litri, e quanti soldi, sono nei tuoi campi? Questo articolo fornisce la formula e la applica passo passo a un'azienda di 120 ettari. Bastano carta e penna.</p>
+        <p>In ogni catalogo hai letto «dal 15 al 25 percento di perdite da sovrapposizione». In uno studio su 21 campi, la media misurata con una barra a sezioni comandate a mano è stata del 12,4 percento<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Ma quanti litri, e quanti soldi, sono nei tuoi campi? Questo articolo fornisce la formula e la applica passo passo a un'azienda di 120 ettari. Bastano carta e penna.</p>
 <h2>Dove si creano le sovrapposizioni</h2>
 <p>Con il controllo manuale delle sezioni il fitofarmaco viene distribuito due volte in tre punti:</p>
 <ol>
 <li><strong>Svolte in capezzagna:</strong> quando la barra entra ed esce dalla fascia di bordo, l'operatore chiude una sezione in ritardo o la apre in anticipo. A ogni svolta viene irrorata due volte una superficie pari a larghezza della barra × distanza di ritardo.</li>
-<li><strong>Sovrapposizione tra passate:</strong> nelle passate parallele il conducente non riesce a mantenere esattamente la traiettoria; tra una passata e l'altra restano da 30 a 80 cm di sovrapposizione. Questa perdita silenziosa riguarda tutto il campo.</li>
-<li><strong>Appezzamenti a cuneo:</strong> nei campi non rettangolari le ultime passate si restringono; parte della barra finisce su terreno già trattato o sull'appezzamento del vicino.</li>
+<li><strong>Sovrapposizione tra passate:</strong> nelle passate parallele il conducente non riesce a mantenere esattamente la traiettoria; tra una passata e l'altra resta una sovrapposizione. La Kansas State University la stima in circa il 10 percento della larghezza di lavoro guidando senza sistema di guida e nel 5 percento per un buon conducente<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. Questa perdita silenziosa riguarda tutto il campo.</li>
+<li><strong>Appezzamenti a cuneo:</strong> nei campi non rettangolari le ultime passate si restringono; parte della barra finisce su terreno già trattato o sull'appezzamento del vicino<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>La guida parallela elimina la voce due; il controllo automatico delle sezioni elimina le voci uno e tre.</p>
+<p>La guida parallela riduce la voce due; il controllo automatico delle sezioni riduce le voci uno e tre.</p>
 <h2>La formula</h2>
 <p>Calcoliamo le tre voci separatamente e le sommiamo. I dati che ti servono:</p>
 <ul>
 <li><strong>A:</strong> superficie del campo (ha)</li>
 <li><strong>B:</strong> larghezza della barra (m)</li>
 <li><strong>L:</strong> lunghezza media della passata (m)</li>
-<li><strong>g:</strong> sovrapposizione per passata (m), tipicamente 0,5 m guidando senza GPS</li>
-<li><strong>d:</strong> distanza di ritardo in svolta (m), tipicamente 3 m con comando manuale</li>
-<li><strong>k:</strong> quota di cunei/irregolarità, 2 percento nei campi rettangolari, dal 6 al 10 percento in quelli irregolari</li>
+<li><strong>g:</strong> sovrapposizione per passata (m); nell'esempio abbiamo preso 0,5 m. La regola del 5 percento dà 1,2 m con una barra da 24 m, quindi è un valore prudente</li>
+<li><strong>d:</strong> distanza di ritardo in svolta (m); nell'esempio abbiamo preso 3 m, cioè circa 1 secondo di ritardo a 10 km/h</li>
+<li><strong>k:</strong> quota di cunei/irregolarità; la nostra ipotesi è 2 percento nei campi rettangolari e dal 6 al 10 percento in quelli irregolari; adattala ai tuoi campi</li>
 </ul>
 <p><strong>1. Sovrapposizione tra passate (ha):</strong> numero di passate ≈ (A × 10.000) / (B × L). Ogni passata irrora due volte g × L m².<br />
 Perdita₁ = passate × g × L / 10.000 = A × g / B</p>
@@ -282,9 +282,10 @@ Perdita₂ = passate × 2 × B × d / 10.000 = A × 2d / L</p>
 <strong>Perdita₂</strong> = 120 × 6 / 400 = <strong>1,8 ha</strong><br />
 <strong>Perdita₃</strong> = 120 × 0,05 = <strong>6,0 ha</strong></p>
 <p>Totale = 10,3 ha, quindi l'<strong>8,6 percento</strong> della superficie trattata nella stagione viene irrorato due volte. Può sembrare poco, ma con tre trattamenti a stagione (diserbante, fungicida, insetticida) sono 31 ettari di fitofarmaco sprecati.</p>
-<p>Con un costo del fitofarmaco di 40 € per ettaro: 31 × 40 = <strong>1.240 € all'anno</strong>, senza contare la fitotossicità sulle strisce trattate due volte e il gasolio in più.</p>
-<p>Nelle aziende con molti appezzamenti irregolari, k = 10 percento e g = 0,8 m portano lo stesso calcolo al 14 percento, ed è da qui che vengono i numeri dei cataloghi.</p>
-<h2>Quale tecnologia elimina quale voce?</h2>
+<p>Con un costo del fitofarmaco di 40 € per ettaro: 31 × 40 = <strong>1.240 € all'anno</strong>, senza contare il gasolio in più e i danni che una doppia dose di alcuni prodotti può causare alla coltura<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</p>
+<p>Nelle aziende con molti appezzamenti irregolari, k = 10 percento e g = 0,8 m portano lo stesso calcolo a circa il 15 percento.</p>
+<h2>Quale tecnologia riduce quale voce?</h2>
+<p>I valori della tabella non sono misure, ma ipotesi che abbiamo adottato per il calcolo. Per la guida parallela, 0,3 m è l'estremo migliore dell'intervallo 0,30–0,38 m che la Kansas State University indica per la correzione satellitare gratuita<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup>; con 0,38 m il risparmio dovuto alla guida scende a circa 70 € all'anno.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@ Perdita₂ = passate × 2 × B × d / 10.000 = A × 2d / L</p>
 <tbody>
 <tr>
 <td>Sovrapposizione tra passate</td>
-<td>g 0,5 → 0,15 m: <strong>meno 70%</strong></td>
+<td>g 0,5 → 0,3 m: <strong>meno 40%</strong></td>
 <td>uguale</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@ Perdita₂ = passate × 2 × B × d / 10.000 = A × 2d / L</p>
 </table>
 <p>Per l'azienda dell'esempio:</p>
 <ul>
-<li>Con <a href="/it/products/nova-2n/">Nova 2N</a> la perdita scende da 10,3 a 8,5 ha (circa 220 € all'anno)</li>
-<li>Con <a href="/it/products/nova-200/">Nova 200</a> la perdita scende da 10,3 a 1,8 ha (circa <strong>1.020 €</strong> all'anno)</li>
+<li>Con <a href="/it/products/nova-2n/">Nova 2N</a> la perdita scende da 10,3 a 9,3 ha (circa 120 € di risparmio all'anno)</li>
+<li>Con <a href="/it/products/nova-200/">Nova 200</a> la perdita scende da 10,3 a 2,6 ha (circa 930 € di risparmio all'anno). È il limite massimo, quello in cui tutto va come nelle nostre ipotesi</li>
 </ul>
-<p>Quindi in questa azienda il controllo automatico delle sezioni si ripaga in poche stagioni, più in fretta con barre più larghe di 24 m e su terreni più irregolari, e molto più in fretta dove il costo del fitofarmaco per ettaro è più alto rispetto a questo esempio prudente.</p>
+<p>In campo il risultato può essere più basso. Nello studio sui 21 campi il controllo automatico delle sezioni aveva dimezzato la distribuzione in eccesso<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Con la stessa percentuale questa azienda risparmierebbe circa <strong>620 €</strong> all'anno; è più prudente fare i conti con questa cifra.</p>
+<p>Per trovare il tempo di rientro, dividi il prezzo del sistema per il tuo risparmio annuo. Con una barra larga si accorcia, su superfici piccole si allunga. In un calcolo statunitense del 2006 un'azienda di 243 ettari risultava in perdita e il punto di pareggio cadeva tra 486 e 729 ettari<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. Da allora i prezzi sono cambiati; rifai il calcolo con i tuoi numeri.</p>
 <h2>Come trovare i tuoi numeri</h2>
 <ul>
 <li><strong>Larghezza della barra e lunghezza della passata:</strong> dalla macchina e dal registro dei campi.</li>
-<li><strong>Sovrapposizione (g):</strong> misura con un metro la distanza tra le tracce delle ruote di due passate; da 0,4 a 0,8 m è normale senza GPS.</li>
+<li><strong>Sovrapposizione (g):</strong> misura con un metro la larghezza in cui si sovrappongono le strisce trattate di due passate vicine; fai la media di alcune passate.</li>
 <li><strong>Ritardo (d):</strong> segna il punto in cui chiudi la sezione in capezzagna e quello in cui finisce davvero la fascia di bordo; la distanza tra i due.</li>
 <li><strong>Portata degli ugelli e dose obiettivo:</strong> centrare la dose giusta è la condizione per qualsiasi calcolo delle perdite; verificala con il <a href="/it/tools/nozzle/">Calcolatore Ugelli</a>.</li>
-<li><strong>Superficie coperta registrata:</strong> i computer Nova mostrano la superficie realmente coperta alla fine di un lavoro. La differenza rispetto alla superficie registrata del campo è il tuo vero tasso di sovrapposizione. <a href="/it/products/tim-app/">TIM APP</a> riporta questa differenza per ogni lavoro.</li>
+<li><strong>Superficie coperta registrata:</strong> i computer Nova mostrano la superficie totale irrorata alla fine di un lavoro. Confrontala con il confine misurato del campo, non con la superficie catastale; la differenza indica la tua sovrapposizione. <a href="/it/products/tim-app/">TIM APP</a> riporta questa differenza per ogni lavoro.</li>
 </ul>
 <p>Abbiamo spiegato come funziona il controllo automatico delle sezioni in <a href="/it/blog/auto-section-control-savings/">questo articolo</a>. Se può essere montato sulla tua irroratrice lo trovi nella <a href="/it/blog/sprayer-gps-retrofit/">guida al retrofit GPS</a>.</p>
+<h2>Fonti</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@ Perdita₂ = passate × 2 × B × d / 10.000 = A × 2d / L</p>
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

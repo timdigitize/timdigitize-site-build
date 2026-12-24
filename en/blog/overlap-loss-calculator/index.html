@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>You have read "15 to 25 percent overlap loss" in every catalog. But how many litres, and how much money, is that on your fields? This article gives the formula and works it through on a 120-hectare farm step by step. Pen and paper are enough.</p>
+        <p>You have read "15 to 25 percent overlap loss" in every catalog. In a study of 21 fields, the average measured with a boom whose sections were switched by hand was 12.4 percent<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. So how many litres, and how much money, is that on your fields? This article gives the formula and works it through on a 120-hectare farm step by step. Pen and paper are enough.</p>
 <h2>Where overlap happens</h2>
 <p>With manual section control chemical is applied twice in three places:</p>
 <ol>
 <li><strong>Headland turns:</strong> as the boom enters and leaves the edge strip the operator closes a section late or opens it early. Each turn double-sprays an area of boom width × delay distance.</li>
-<li><strong>Pass-to-pass overlap:</strong> on parallel passes the driver cannot hold the track exactly; 30 to 80 cm of overlap remains between passes. This silent loss covers the whole field.</li>
-<li><strong>Wedge-shaped parcels:</strong> on non-rectangular fields the last passes narrow; part of the boom falls on sprayed ground or the neighbour's parcel.</li>
+<li><strong>Pass-to-pass overlap:</strong> on parallel passes the driver cannot hold the track exactly; some overlap remains between passes. Kansas State University assumes about 10 percent of the working width when driving without guidance, and 5 percent for a good driver<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. This silent loss covers the whole field.</li>
+<li><strong>Wedge-shaped parcels:</strong> on non-rectangular fields the last passes narrow; part of the boom falls on sprayed ground or the neighbour's parcel<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>Guidance removes item two; automatic section control removes items one and three.</p>
+<p>Guidance reduces item two; automatic section control reduces items one and three.</p>
 <h2>The formula</h2>
 <p>We calculate the three items separately and add them. The data you need:</p>
 <ul>
 <li><strong>A:</strong> field area (ha)</li>
 <li><strong>B:</strong> boom width (m)</li>
 <li><strong>L:</strong> average pass length (m)</li>
-<li><strong>g:</strong> overlap per pass (m), typically 0.5 m when driving without GPS</li>
-<li><strong>d:</strong> delay distance at the turn (m), typically 3 m with manual switching</li>
-<li><strong>k:</strong> wedge/irregularity share, 2 percent on rectangular fields, 6 to 10 percent on irregular ones</li>
+<li><strong>g:</strong> overlap per pass (m); we used 0.5 m in the example. The 5 percent rule gives 1.2 m on a 24 m boom, so this is a cautious value</li>
+<li><strong>d:</strong> delay distance at the turn (m); we used 3 m in the example, which is a delay of about 1 second at 10 km/h</li>
+<li><strong>k:</strong> wedge/irregularity share; our assumption is 2 percent on rectangular fields and 6 to 10 percent on irregular ones. Change it to suit your own fields</li>
 </ul>
 <p><strong>1. Pass overlap (ha):</strong> number of passes ≈ (A × 10,000) / (B × L). Each pass double-sprays g × L m².<br />
 Loss₁ = passes × g × L / 10,000 = A × g / B</p>
@@ -282,9 +282,10 @@ Loss₂ = passes × 2 × B × d / 10,000 = A × 2d / L</p>
 <strong>Loss₂</strong> = 120 × 6 / 400 = <strong>1.8 ha</strong><br />
 <strong>Loss₃</strong> = 120 × 0.05 = <strong>6.0 ha</strong></p>
 <p>Total = 10.3 ha, so <strong>8.6 percent</strong> of the seasonal application area is sprayed twice. That may look modest, but with three applications per season (herbicide, fungicide, insecticide) it is 31 hectares of chemical wasted.</p>
-<p>At a chemical cost of 40 € per hectare: 31 × 40 = <strong>1,240 € per year</strong>, before counting phytotoxicity on double-sprayed strips and the extra diesel.</p>
-<p>On farms with many irregular parcels, k = 10 percent and g = 0.8 m push the same calculation to 14 percent, which is where the catalog figures come from.</p>
-<h2>Which technology removes which item?</h2>
+<p>At a chemical cost of 40 € per hectare: 31 × 40 = <strong>1,240 € per year</strong>. That does not include the extra diesel or the crop damage a double dose of some products can cause<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</p>
+<p>On farms with many irregular parcels, k = 10 percent and g = 0.8 m push the same calculation to about 15 percent.</p>
+<h2>Which technology reduces which item?</h2>
+<p>The values in the table are not measurements; they are assumptions we made for the calculation. The 0.3 m for guidance is the good end of the 0.30–0.38 m range Kansas State gives for free satellite correction<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup>; with 0.38 m, the saving from guidance drops to about 70 € a year.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@ Loss₂ = passes × 2 × B × d / 10,000 = A × 2d / L</p>
 <tbody>
 <tr>
 <td>Pass overlap</td>
-<td>g 0.5 → 0.15 m: <strong>down 70%</strong></td>
+<td>g 0.5 → 0.3 m: <strong>down 40%</strong></td>
 <td>same</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@ Loss₂ = passes × 2 × B × d / 10,000 = A × 2d / L</p>
 </table>
 <p>For the example farm:</p>
 <ul>
-<li>With <a href="/en/products/nova-2n/">Nova 2N</a> the loss drops from 10.3 to 8.5 ha (about 220 € a year)</li>
-<li>With <a href="/en/products/nova-200/">Nova 200</a> the loss drops from 10.3 to 1.8 ha (about <strong>1,020 €</strong> a year)</li>
+<li>With <a href="/en/products/nova-2n/">Nova 2N</a> the loss drops from 10.3 to 9.3 ha (a saving of about 120 € a year)</li>
+<li>With <a href="/en/products/nova-200/">Nova 200</a> the loss drops from 10.3 to 2.6 ha (a saving of about 930 € a year). This is the upper limit, where everything works as we assumed</li>
 </ul>
-<p>So automatic section control pays for itself within a few seasons on this farm, faster on booms wider than 24 m and on more irregular land, and much faster where chemical costs per hectare are higher than in this conservative example.</p>
+<p>The result in the field may be lower. In the 21-field study, automatic section control cut over-application by half<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. At the same rate this farm would save about <strong>620 €</strong> a year, and that is the safer figure to plan with.</p>
+<p>To find the payback time, divide the price of the system by your annual saving. It gets shorter with a wide boom and longer on a small area. In a 2006 US calculation a 243-hectare farm lost money, and the break-even point was between 486 and 729 hectares<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. Prices have changed since then, so run the calculation with your own numbers.</p>
 <h2>How to find your own numbers</h2>
 <ul>
 <li><strong>Boom width and pass length:</strong> from the machine and the field register.</li>
-<li><strong>Overlap (g):</strong> measure the gap between wheel tracks of two passes with a tape; 0.4 to 0.8 m is normal without GPS.</li>
+<li><strong>Overlap (g):</strong> measure with a tape how wide the spray marks of two neighbouring passes overlap, and take the average of several passes.</li>
 <li><strong>Delay (d):</strong> mark where you close the section at the headland and where the edge strip actually ends; the distance between them.</li>
 <li><strong>Nozzle output and target rate:</strong> hitting the right rate is the precondition for any loss calculation; check it with the <a href="/en/tools/nozzle/">Nozzle Calculator</a>.</li>
-<li><strong>Recorded covered area:</strong> Nova computers show the real covered area when a job ends. The difference to the registered field area is your true overlap rate. <a href="/en/products/tim-app/">TIM APP</a> reports that difference for every job.</li>
+<li><strong>Recorded covered area:</strong> Nova computers show the total sprayed area when a job ends. Compare it with a measured field boundary, not with the registered area; the difference shows your overlap. <a href="/en/products/tim-app/">TIM APP</a> reports that difference for every job.</li>
 </ul>
 <p>We explained how automatic section control works in <a href="/en/blog/auto-section-control-savings/">this article</a>. Whether it can be fitted to your sprayer is covered in the <a href="/en/blog/sprayer-gps-retrofit/">GPS retrofit guide</a>.</p>
+<h2>Sources</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@ Loss₂ = passes × 2 × B × d / 10,000 = A × 2d / L</p>
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

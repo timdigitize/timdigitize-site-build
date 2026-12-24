@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>Vous avez lu « 15 à 25 pour cent de pertes par chevauchement » dans tous les catalogues. Mais combien de litres, et combien d'argent, cela représente-t-il sur vos parcelles ? Cet article donne la formule et l'applique étape par étape à une exploitation de 120 hectares. Un crayon et une feuille suffisent.</p>
+        <p>Vous avez lu « 15 à 25 pour cent de pertes par chevauchement » dans tous les catalogues. Dans une étude sur 21 parcelles, la moyenne mesurée avec une rampe dont les tronçons étaient commandés à la main était de 12,4 pour cent<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Mais combien de litres, et combien d'argent, cela représente-t-il sur vos parcelles ? Cet article donne la formule et l'applique étape par étape à une exploitation de 120 hectares. Un crayon et une feuille suffisent.</p>
 <h2>Où se produit le chevauchement</h2>
 <p>Avec une gestion manuelle des tronçons, le produit est appliqué deux fois à trois endroits :</p>
 <ol>
 <li><strong>Demi-tours en tournière :</strong> quand la rampe entre dans la bande de bordure ou en sort, le chauffeur ferme un tronçon trop tard ou l'ouvre trop tôt. Chaque demi-tour pulvérise deux fois une surface égale à largeur de rampe × distance de retard.</li>
-<li><strong>Chevauchement entre passages :</strong> sur des passages parallèles, le chauffeur ne peut pas tenir la trajectoire exactement ; il reste 30 à 80 cm de chevauchement entre deux passages. Cette perte silencieuse concerne toute la parcelle.</li>
-<li><strong>Parcelles en pointe :</strong> sur les parcelles non rectangulaires, les derniers passages se rétrécissent ; une partie de la rampe tombe sur une zone déjà traitée ou sur la parcelle du voisin.</li>
+<li><strong>Chevauchement entre passages :</strong> sur des passages parallèles, le chauffeur ne peut pas tenir la trajectoire exactement ; il reste un chevauchement entre deux passages. L'Université d'État du Kansas l'estime à environ 10 pour cent de la largeur de travail en conduite sans guidage, et à 5 pour cent pour un bon conducteur<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. Cette perte silencieuse concerne toute la parcelle.</li>
+<li><strong>Parcelles en pointe :</strong> sur les parcelles non rectangulaires, les derniers passages se rétrécissent ; une partie de la rampe tombe sur une zone déjà traitée ou sur la parcelle du voisin<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>Le guidage supprime le point deux ; la coupure automatique de tronçons supprime les points un et trois.</p>
+<p>Le guidage réduit le point deux ; la coupure automatique de tronçons réduit les points un et trois.</p>
 <h2>La formule</h2>
 <p>On calcule les trois postes séparément puis on les additionne. Les données nécessaires :</p>
 <ul>
 <li><strong>A :</strong> surface de la parcelle (ha)</li>
 <li><strong>B :</strong> largeur de rampe (m)</li>
 <li><strong>L :</strong> longueur moyenne d'un passage (m)</li>
-<li><strong>g :</strong> chevauchement par passage (m), généralement 0,5 m en conduite sans GPS</li>
-<li><strong>d :</strong> distance de retard au demi-tour (m), généralement 3 m en commande manuelle</li>
-<li><strong>k :</strong> part due aux pointes et irrégularités, 2 pour cent sur parcelles rectangulaires, 6 à 10 pour cent sur parcelles irrégulières</li>
+<li><strong>g :</strong> chevauchement par passage (m) ; nous avons pris 0,5 m dans l'exemple. La règle des 5 pour cent donne 1,2 m pour une rampe de 24 m, c'est donc une valeur prudente</li>
+<li><strong>d :</strong> distance de retard au demi-tour (m) ; nous avons pris 3 m dans l'exemple, soit environ 1 seconde de retard à 10 km/h</li>
+<li><strong>k :</strong> part due aux pointes et irrégularités ; notre hypothèse est de 2 pour cent sur parcelles rectangulaires et de 6 à 10 pour cent sur parcelles irrégulières ; adaptez-la à vos parcelles</li>
 </ul>
 <p><strong>1. Chevauchement entre passages (ha) :</strong> nombre de passages ≈ (A × 10 000) / (B × L). Chaque passage pulvérise deux fois g × L m².<br />
 Perte₁ = passages × g × L / 10 000 = A × g / B</p>
@@ -282,9 +282,10 @@ Perte₂ = passages × 2 × B × d / 10 000 = A × 2d / L</p>
 <strong>Perte₂</strong> = 120 × 6 / 400 = <strong>1,8 ha</strong><br />
 <strong>Perte₃</strong> = 120 × 0,05 = <strong>6,0 ha</strong></p>
 <p>Total = 10,3 ha, soit <strong>8,6 pour cent</strong> de la surface traitée dans la saison pulvérisée deux fois. Cela peut sembler modeste, mais avec trois applications par saison (herbicide, fongicide, insecticide), cela fait 31 hectares de produit gaspillé.</p>
-<p>Avec un coût de produit de 40 € par hectare : 31 × 40 = <strong>1 240 € par an</strong>, sans compter la phytotoxicité sur les bandes traitées deux fois ni le gazole supplémentaire.</p>
-<p>Sur les exploitations comptant beaucoup de parcelles irrégulières, k = 10 pour cent et g = 0,8 m portent le même calcul à 14 pour cent, et c'est de là que viennent les chiffres des catalogues.</p>
-<h2>Quelle technologie supprime quel poste ?</h2>
+<p>Avec un coût de produit de 40 € par hectare : 31 × 40 = <strong>1 240 € par an</strong>, sans compter le gazole supplémentaire ni les dégâts qu'une double dose de certains produits peut causer à la culture<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</p>
+<p>Sur les exploitations comptant beaucoup de parcelles irrégulières, k = 10 pour cent et g = 0,8 m portent le même calcul à environ 15 pour cent.</p>
+<h2>Quelle technologie réduit quel poste ?</h2>
+<p>Les valeurs du tableau ne sont pas des mesures, mais les hypothèses retenues pour le calcul. Pour le guidage, 0,3 m correspond au meilleur bout de la plage de 0,30 à 0,38 m que l'Université d'État du Kansas donne pour la correction satellite gratuite<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup> ; avec 0,38 m, l'économie due au guidage tombe à environ 70 € par an.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@ Perte₂ = passages × 2 × B × d / 10 000 = A × 2d / L</p>
 <tbody>
 <tr>
 <td>Chevauchement entre passages</td>
-<td>g 0,5 → 0,15 m : <strong>baisse de 70 %</strong></td>
+<td>g 0,5 → 0,3 m : <strong>baisse de 40 %</strong></td>
 <td>identique</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@ Perte₂ = passages × 2 × B × d / 10 000 = A × 2d / L</p>
 </table>
 <p>Pour l'exploitation de l'exemple :</p>
 <ul>
-<li>Avec le <a href="/fr/products/nova-2n/">Nova 2N</a>, la perte passe de 10,3 à 8,5 ha (environ 220 € par an)</li>
-<li>Avec le <a href="/fr/products/nova-200/">Nova 200</a>, la perte passe de 10,3 à 1,8 ha (environ <strong>1 020 €</strong> par an)</li>
+<li>Avec le <a href="/fr/products/nova-2n/">Nova 2N</a>, la perte passe de 10,3 à 9,3 ha (environ 120 € d'économie par an)</li>
+<li>Avec le <a href="/fr/products/nova-200/">Nova 200</a>, la perte passe de 10,3 à 2,6 ha (environ 930 € d'économie par an). C'est la limite haute, celle où tout se passe comme dans nos hypothèses</li>
 </ul>
-<p>La coupure automatique de tronçons est donc amortie en quelques saisons sur cette exploitation, plus vite avec des rampes de plus de 24 m et sur des terres plus irrégulières, et bien plus vite là où le coût du produit par hectare est plus élevé que dans cet exemple prudent.</p>
+<p>Au champ, le résultat peut être plus faible. Dans l'étude sur 21 parcelles, la coupure automatique de tronçons avait réduit la surapplication de moitié<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Au même taux, cette exploitation économiserait environ <strong>620 €</strong> par an ; il est plus sûr de bâtir vos prévisions sur ce chiffre.</p>
+<p>Pour trouver la durée d'amortissement, divisez le prix du système par votre économie annuelle. Elle raccourcit avec une rampe large et s'allonge sur une petite surface. Dans un calcul américain de 2006, une exploitation de 243 hectares perdait de l'argent et le seuil de rentabilité se situait entre 486 et 729 hectares<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. Les prix ont changé depuis ; refaites le calcul avec vos propres chiffres.</p>
 <h2>Comment trouver vos propres chiffres</h2>
 <ul>
 <li><strong>Largeur de rampe et longueur de passage :</strong> d'après la machine et le registre parcellaire.</li>
-<li><strong>Chevauchement (g) :</strong> mesurez au mètre ruban l'écart entre les traces de roues de deux passages ; 0,4 à 0,8 m est normal sans GPS.</li>
+<li><strong>Chevauchement (g) :</strong> mesurez au mètre ruban la largeur sur laquelle les bandes traitées de deux passages voisins se recouvrent ; faites la moyenne de plusieurs passages.</li>
 <li><strong>Retard (d) :</strong> repérez l'endroit où vous fermez le tronçon en tournière et celui où la bande de bordure se termine réellement ; c'est la distance entre les deux.</li>
 <li><strong>Débit des buses et dose cible :</strong> atteindre la bonne dose est la condition préalable à tout calcul de pertes ; vérifiez-la avec le <a href="/fr/tools/nozzle/">Calculateur de Buses</a>.</li>
-<li><strong>Surface couverte enregistrée :</strong> les ordinateurs Nova affichent la surface réellement couverte à la fin d'un chantier. L'écart avec la surface déclarée de la parcelle est votre vrai taux de chevauchement. <a href="/fr/products/tim-app/">TIM APP</a> indique cet écart pour chaque chantier.</li>
+<li><strong>Surface couverte enregistrée :</strong> les ordinateurs Nova affichent la surface totale pulvérisée à la fin d'un chantier. Comparez-la au contour mesuré de la parcelle, pas à la surface cadastrale ; l'écart indique votre chevauchement. <a href="/fr/products/tim-app/">TIM APP</a> indique cet écart pour chaque chantier.</li>
 </ul>
 <p>Nous avons expliqué le fonctionnement de la coupure automatique de tronçons dans <a href="/fr/blog/auto-section-control-savings/">cet article</a>. Le <a href="/fr/blog/sprayer-gps-retrofit/">guide d'équipement GPS</a> indique si elle peut être installée sur votre pulvérisateur.</p>
+<h2>Sources</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@ Perte₂ = passages × 2 × B × d / 10 000 = A × 2d / L</p>
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

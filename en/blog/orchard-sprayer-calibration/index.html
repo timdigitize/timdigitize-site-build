@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/orchard-sprayer-calibration/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -251,35 +251,35 @@
         <p>A field sprayer aims at a flat surface: the boom runs parallel to the ground and each nozzle covers the strip in front of it. In an orchard the target is a vertical wall: the tree row. Fan air carries the spray into the leaves, the nozzles point sideways and upwards, and every droplet that passes above or below the canopy is wasted. That is why an airblast sprayer is set up with a different logic from a field sprayer.</p>
 <p>This article walks through setting up an orchard (airblast) sprayer step by step: the dose calculation, nozzle flow, nozzle distribution and fan air.</p>
 <h2>Think of the dose per tree: tree row volume</h2>
-<p>A young planting and a mature apple orchard on the same hectare do not need the same amount of chemical. Their leaf area is very different. The common way to account for this is <strong>tree row volume</strong>:</p>
+<p>A young planting and a mature apple orchard on the same hectare do not need the same amount of chemical. Their leaf area is very different. The common way to account for this is <strong>tree row volume</strong><sup id="fnref:wsu"><a class="footnote-ref" href="#fn:wsu">1</a></sup>:</p>
 <p><strong>Tree row volume (m³/ha) = Tree height (m) × Canopy width (m) × 10,000 ÷ Row spacing (m)</strong></p>
 <p>Example: trees 3 m tall, canopy 2 m wide, rows 4 m apart → 3 × 2 × 10,000 ÷ 4 = <strong>15,000 m³/ha</strong>.</p>
 <p>Some product labels and advisers give the dose per volume: "so much per 1,000 m³ of tree volume". If your label gives such a value, this calculation turns it into an application volume per hectare. For example, if 50 litres per 1,000 m³ is recommended: 15 × 50 = <strong>750 l/ha</strong>. That number only illustrates the calculation; your own dose must always come from the label and your local agronomist.</p>
-<p>Recalculate tree row volume every season. The canopy shrinks after pruning and grows by midsummer, so a fixed l/ha figure can be too much in spring and too little in summer.</p>
+<p>Recalculate tree row volume every season, and repeat the calibration at the start and in the middle of the season<sup id="fnref:bc"><a class="footnote-ref" href="#fn:bc">2</a></sup>. The canopy shrinks after pruning and grows by midsummer, so a fixed l/ha figure can be too much in spring and too little in summer.</p>
 <h2>Work out the nozzle flow</h2>
-<p>An airblast sprayer treats two half rows per pass, so the working width of one pass equals the row spacing. Total flow and flow per nozzle are:</p>
+<p>An airblast sprayer treats two half rows per pass, so the working width of one pass equals the row spacing. Total flow and flow per nozzle are<sup id="fnref:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup>:</p>
 <p><strong>Total flow (l/min) = Dose (l/ha) × Speed (km/h) × Row spacing (m) ÷ 600</strong></p>
 <p><strong>Nozzle flow (l/min) = Total flow ÷ Number of open nozzles (both sides together)</strong></p>
 <p>Example: 750 l/ha, 6 km/h, 4 m row spacing → 750 × 6 × 4 ÷ 600 = <strong>30 l/min</strong> in total. With 6 nozzles open on each side there are 12 nozzles: 30 ÷ 12 = <strong>2.5 l/min</strong> per nozzle.</p>
-<p>The <a href="/en/tools/nozzle/">Nozzle Calculator</a> finds the nozzle and pressure for that flow. Take the speed from a real measurement, not from the tractor dashboard: the <a href="/en/tools/gps-speed/">GPS Speed Meter</a> shows your true forward speed on your phone. In most orchards a steady 5–8 km/h is a good starting point for both coverage and for letting the fan air get into the tree.</p>
+<p>The <a href="/en/tools/nozzle/">Nozzle Calculator</a> finds the nozzle and pressure for that flow. Take the speed from a real measurement, not from the tractor dashboard: the <a href="/en/tools/gps-speed/">GPS Speed Meter</a> shows your true forward speed on your phone. In some trials the best results came at about 4–6.5 km/h<sup id="fnref:ozkan539"><a class="footnote-ref" href="#fn:ozkan539">4</a></sup>; confirm the speed in your own orchard with water-sensitive paper.</p>
 <h2>Open and distribute the nozzles to fit the tree</h2>
-<p>The arc of nozzles on an airblast sprayer usually covers a wider area than the tree. This is the setup step that saves the most:</p>
+<p>The arc of nozzles on an airblast sprayer usually covers a wider area than the tree. Closing the nozzles that do not line up with the tree keeps chemical from being wasted<sup id="fnref:deveau"><a class="footnote-ref" href="#fn:deveau">5</a></sup>:</p>
 <ul>
 <li><strong>Close the nozzles that point above the tree.</strong> If the canopy ends at 3 m, a nozzle aimed higher sprays the sky.</li>
 <li><strong>Close the nozzles that point below the trunk.</strong> If the canopy starts 60 cm above the ground, the lowest nozzle sprays the soil.</li>
-<li><strong>Put the flow where the canopy is dense.</strong> A common practice is to deliver roughly two thirds of the total volume to the upper half of the canopy, because the leaves are densest there and the air weakens as it rises. You do this by fitting larger nozzles at the top and smaller ones at the bottom.</li>
+<li><strong>Put the flow where the canopy is dense.</strong> An old rule is to deliver two thirds of the volume to the upper half of the canopy. That can work on large trees with wide canopies; in narrow, closely planted orchards an even distribution may be enough<sup id="fnref2:deveau"><a class="footnote-ref" href="#fn:deveau">5</a></sup>. Adjust the distribution by fitting nozzles of different sizes and check it with water-sensitive paper.</li>
 </ul>
 <p>Remember to subtract the nozzles you close from the "number of open nozzles" in the flow calculation.</p>
 <h2>Set the fan air</h2>
-<p>The job of the fan air is to carry the droplets to the leaves, not to blow them through the tree and out the other side. The goal is to replace the air inside the canopy with air that carries spray.</p>
+<p>The job of the fan air is to carry the droplets to the leaves, not to blow them through the tree and out the other side. The goal is to replace the air inside the canopy with air that carries spray<sup id="fnref2:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup>.</p>
 <ul>
 <li><strong>Too much air</strong> whips the leaves, droplets leave through the back of the tree and drift increases. This is common with young trees and thin canopies.</li>
 <li><strong>Too little air</strong> leaves the inside and the top of the canopy unsprayed.</li>
 </ul>
-<p>For a practical check, use water-sensitive paper: hang a few cards on the outside, inside and top of the canopy, make one pass with clean water and compare the staining. If the inside stays blank, raise the air or slow down. If cards in the next row are also wet, there is too much air.</p>
-<p>In windy and hot hours fan air makes drift worse. Before you go out, check wind, temperature and humidity with the <a href="/en/tools/spray-weather/">Spray Weather</a> tool.</p>
+<p>For a practical check, use water-sensitive paper<sup id="fnref:pnw749"><a class="footnote-ref" href="#fn:pnw749">6</a></sup>: hang a few cards on the outside, inside and top of the canopy, make one pass with clean water and compare the staining. If the inside stays blank, raise the air or slow down. If cards in the next row are also wet, there is too much air.</p>
+<p>Wind, high temperature and low humidity raise the risk of drift, and too much fan air makes it worse<sup id="fnref2:ozkan539"><a class="footnote-ref" href="#fn:ozkan539">4</a></sup>. Before you go out, check wind, temperature and humidity with the <a href="/en/tools/spray-weather/">Spray Weather</a> tool.</p>
 <h2>Confirm with a bucket test</h2>
-<p>However good the calculation, the measurement has the last word. Run the system at real working pressure, fit hoses to the nozzle tips and collect the output of several nozzles on each side in a measuring jug for <strong>exactly 1 minute</strong>. If what you measure is more than <strong>5%</strong> away from the target, the nozzle or pressure needs adjusting. For the details of the bucket test see our <a href="/en/blog/sprayer-calibration-guide/">Sprayer Calibration</a> guide.</p>
+<p>However good the calculation, the measurement has the last word. Run the system at real working pressure, fit hoses to the nozzle tips and collect the output of every nozzle in a measuring jug for <strong>exactly 1 minute</strong>. Clean any nozzle that is <strong>more than 10%</strong> away from the expected value, and replace it if that does not fix it<sup id="fnref2:pnw749"><a class="footnote-ref" href="#fn:pnw749">6</a></sup>. If the total flow is <strong>more than 5%</strong> off target, adjust the pressure, speed or nozzle size<sup id="fnref3:ozkan537"><a class="footnote-ref" href="#fn:ozkan537">3</a></sup>. For the details of the bucket test see our <a href="/en/blog/sprayer-calibration-guide/">Sprayer Calibration</a> guide.</p>
 <h2>Hold the dose at row ends and when speed changes</h2>
 <p>A manually set airblast sprayer gives the right dose only at the speed it was set for. Speed drops uphill and rises on the flat, and the dose drifts with it. At the row end, while the machine slows down, the nozzles keep flowing at the same rate and that spot gets too much chemical.</p>
 <p>A rate controller solves this. <a href="/en/products/nova-110/">Nova 110</a> is a sprayer computer built for orchard and vineyard sprayers:</p>
@@ -291,6 +291,30 @@
 </ul>
 <p>One step further is <a href="/en/products/nova-210/">Nova 210</a>: it records the orchard boundary with GNSS, switches 2 or 4 sections on and off by itself from the field map and GPS position, and gives A–B guidance along the tree rows.</p>
 <p>Both are retrofitted to your existing sprayer. The bucket test stays as the seasonal check, and the computer takes over day-to-day dose control.</p>
+<h2>Sources</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:wsu">
+<p>Washington State University Extension. Tree Row Volume. <a href="https://content.libraries.wsu.edu/digital/api/collection/ext/id/14675/download">content.libraries.wsu.edu</a>&#160;<a class="footnote-backref" href="#fnref:wsu" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:bc">
+<p>Sapsford, K. (2021). Calibrating Airblast Sprayers. Government of British Columbia. <a href="https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/bc_factsheet_-_airblast_sprayer_calibration.pdf">gov.bc.ca</a>&#160;<a class="footnote-backref" href="#fnref:bc" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:ozkan537">
+<p>Ozkan, H. E. (2021). Calibration of Orchard and Vineyard Sprayers (FABE-537). Ohio State University Extension. <a href="https://cfaes.osu.edu/fact-sheet/calibration-orchard-and-vinyard-sprayers">cfaes.osu.edu</a>&#160;<a class="footnote-backref" href="#fnref:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:ozkan537" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:ozkan539">
+<p>Ozkan, H. E. Best Practices for Effective Spraying in Orchards and Vineyards (FABE-539). Ohio State University Extension. <a href="https://ohiograpeweb.cfaes.ohio-state.edu/sites/grapeweb/files/imce/pdf_factsheets/FABE-539-Best_Practices_Orchard_Vineyard_Spraying.pdf">PDF</a>&#160;<a class="footnote-backref" href="#fnref:ozkan539" title="Jump back to footnote 4 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:ozkan539" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:deveau">
+<p>Deveau, J. Airblast Nozzles: Distributing Flow. Sprayers 101. <a href="https://sprayers101.com/airblast-nozzle-distribution/">sprayers101.com</a>&#160;<a class="footnote-backref" href="#fnref:deveau" title="Jump back to footnote 5 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:deveau" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:pnw749">
+<p>Hoheisel, G. A. et al. (2020). Six Steps to Calibrate and Optimize Airblast Sprayers for Orchards and Vineyards (PNW749). Pacific Northwest Extension. <a href="https://viticulture.uga.edu/files/2025/04/PNW749_Six-Steps-to-Calibrate-and-Optimize-Airblast-Sprayers-for-Orchards-and-Vineyards.pdf">PDF</a>&#160;<a class="footnote-backref" href="#fnref:pnw749" title="Jump back to footnote 6 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:pnw749" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -479,12 +503,12 @@
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>

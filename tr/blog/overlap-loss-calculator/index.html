@@ -40,14 +40,14 @@
   <link rel="alternate" hreflang="x-default" href="https://timdigitize.com/en/blog/overlap-loss-calculator/">
 
 
-  <link rel="stylesheet" href="/static/css/main.css?v=1798106170">
+  <link rel="stylesheet" href="/static/css/main.css?v=1798114339">
 
-  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798106170">
-  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798106170">
-  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798106170">
-  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798106170">
-  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798106170">
+  <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico?v=1798114339">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg?v=1798114339">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/images/favicon-32.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/images/favicon-96.png?v=1798114339">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/images/favicon-192.png?v=1798114339">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/images/apple-touch-icon.png?v=1798114339">
   <meta name="theme-color" content="#0A1628">
 
   <script type="application/ld+json">
@@ -248,24 +248,24 @@
 
 
       <div class="blog-post-body" itemprop="articleBody">
-        <p>"Yüzde 15–25 bindirme kaybı" cümlesini kataloglarda çok okudunuz. Peki bu sizin tarlanızda kaç litre, kaç lira? Bu yazıda formülü veriyor, 120 hektarlık bir Trakya işletmesi üzerinden adım adım hesaplıyoruz. Kalem kâğıt yeter.</p>
+        <p>"Yüzde 15–25 bindirme kaybı" cümlesini kataloglarda çok okudunuz. 21 tarlada yapılan bir çalışmada, bölümleri elle kontrol edilen bomda ölçülen ortalama ise %12,4'tü<sup id="fnref:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Peki bu sizin tarlanızda kaç litre, kaç lira? Bu yazıda formülü veriyor, 120 hektarlık bir Trakya işletmesi üzerinden adım adım hesaplıyoruz. Kalem kâğıt yeter.</p>
 <h2>Bindirme nerede oluşur?</h2>
 <p>Manuel bölüm kontrolünde üç yerde ilaç çift atılır:</p>
 <ol>
 <li><strong>Tarla başı dönüşleri:</strong> Bom kenar şeridine girip çıkarken operatör bölümü geç kapatır veya erken açar. Her dönüşte bom genişliği × gecikme mesafesi kadar alan iki kez ilaçlanır.</li>
-<li><strong>Geçiş bindirmeleri:</strong> Paralel geçişlerde sürücü izi tam tutturamaz; iki geçiş arasında 30–80 cm bindirme kalır. Bu, tarlanın tamamına yayılan sessiz bir kayıptır.</li>
-<li><strong>Kama şekilli parseller:</strong> Düzgün dikdörtgen olmayan tarlalarda son geçişler daralır; bomun bir kısmı zaten ilaçlanmış alana ya da komşu parsele düşer.</li>
+<li><strong>Geçiş bindirmeleri:</strong> Paralel geçişlerde sürücü izi tam tutturamaz; iki geçiş arasında bindirme kalır. Kansas State Üniversitesi bunu rehbersiz sürüşte iş genişliğinin yaklaşık %10'u, iyi sürücüde %5'i kabul ediyor<sup id="fnref2:price"><a class="footnote-ref" href="#fn:price">2</a></sup>. Bu, tarlanın tamamına yayılan sessiz bir kayıptır.</li>
+<li><strong>Kama şekilli parseller:</strong> Düzgün dikdörtgen olmayan tarlalarda son geçişler daralır; bomun bir kısmı zaten ilaçlanmış alana ya da komşu parsele düşer<sup id="fnref2:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup>.</li>
 </ol>
-<p>Rehberlik ikinci kalemi, otomatik bölüm kontrolü birinci ve üçüncü kalemi ortadan kaldırır.</p>
+<p>Rehberlik ikinci kalemi, otomatik bölüm kontrolü birinci ve üçüncü kalemi azaltır.</p>
 <h2>Formül</h2>
 <p>Üç kalemi ayrı hesaplayıp toplayacağız. Gereken veriler:</p>
 <ul>
 <li><strong>A:</strong> Tarla alanı (ha)</li>
 <li><strong>B:</strong> Bom genişliği (m)</li>
 <li><strong>L:</strong> Ortalama geçiş uzunluğu (m)</li>
-<li><strong>g:</strong> Geçiş başına bindirme (m) — GPS'siz sürüşte tipik 0,5 m</li>
-<li><strong>d:</strong> Dönüşte gecikme mesafesi (m) — elle anahtarlamada tipik 3 m</li>
-<li><strong>k:</strong> Kama/düzensizlik payı — dikdörtgen tarlada %2, düzensiz parselde %6–10</li>
+<li><strong>g:</strong> Geçiş başına bindirme (m) — örnekte 0,5 m aldık; %5 kuralı 24 m bomda 1,2 m eder, yani bu temkinli bir değerdir</li>
+<li><strong>d:</strong> Dönüşte gecikme mesafesi (m) — örnekte 3 m aldık; 10 km/s hızda yaklaşık 1 saniyelik gecikme demektir</li>
+<li><strong>k:</strong> Kama/düzensizlik payı — bizim varsayımımız dikdörtgen tarlada %2, düzensiz parselde %6–10; kendi tarlanıza göre değiştirin</li>
 </ul>
 <p><strong>1. Geçiş bindirmesi (ha):</strong> Geçiş sayısı ≈ (A × 10.000) / (B × L). Her geçişte g × L m² çift atılır.<br />
 Kayıp₁ = geçiş sayısı × g × L / 10.000 = A × g / B</p>
@@ -281,10 +281,11 @@ Kayıp₂ = geçiş sayısı × 2 × B × d / 10.000 = A × 2d / L</p>
 <p><strong>Kayıp₁</strong> = 120 × 0,5 / 24 = <strong>2,5 ha</strong><br />
 <strong>Kayıp₂</strong> = 120 × 6 / 400 = <strong>1,8 ha</strong><br />
 <strong>Kayıp₃</strong> = 120 × 0,05 = <strong>6,0 ha</strong></p>
-<p>Toplam = 10,3 ha, yani sezonluk uygulama alanının <strong>%8,6'sı</strong> çift ilaçlanıyor. Bu düşük görünebilir; ama sezon boyunca 3 uygulama (yabancı ot, fungisit, insektisit) yapılıyorsa 31 hektar ilaç boşa gidiyor demektir.</p>
-<p>Hektar başına ilaç maliyeti 1.200 ₺ alınırsa: 31 × 1.200 = <strong>37.200 ₺/yıl</strong>. Buna çift ilaçlanan şeritlerdeki fitotoksisite ve fazladan yakılan mazot dahil değil.</p>
-<p>Düzensiz parselleri çok olan işletmelerde k = %10 ve g = 0,8 m ile aynı hesap %14'e çıkar; katalog rakamları buradan geliyor.</p>
-<h2>Hangi teknoloji hangi kalemi siler?</h2>
+<p>Toplam = 10,3 ha, yani sezonluk uygulama alanının <strong>%8,6'sı</strong> çift ilaçlanıyor. Bu düşük görünebilir; ama sezon boyunca 3 uygulama (yabancı ot, fungisit, insektisit) yapılıyorsa 31 hektarlık ilaç boşa gidiyor demektir.</p>
+<p>Hektar başına ilaç maliyeti 1.200 ₺ alınırsa: 31 × 1.200 = <strong>37.200 ₺/yıl</strong>. Buna fazladan yakılan mazot ve çift dozun bazı ilaçlarda bitkiye verebileceği zarar<sup id="fnref:stombaugh"><a class="footnote-ref" href="#fn:stombaugh">3</a></sup> dahil değil.</p>
+<p>Düzensiz parselleri çok olan işletmelerde k = %10 ve g = 0,8 m ile aynı hesap yaklaşık %15'e çıkar.</p>
+<h2>Hangi teknoloji hangi kalemi azaltır?</h2>
+<p>Tablodaki değerler ölçüm değil, hesap için aldığımız varsayımlardır. Rehberlikte 0,3 m, Kansas State'in ücretsiz uydu düzeltmesi için verdiği 0,30–0,38 m aralığının iyi ucudur<sup id="fnref:price"><a class="footnote-ref" href="#fn:price">2</a></sup>; 0,38 m alırsanız rehberliğin tasarrufu yılda yaklaşık 2.200 ₺'ye düşer.</p>
 <table>
 <thead>
 <tr>
@@ -296,7 +297,7 @@ Kayıp₂ = geçiş sayısı × 2 × B × d / 10.000 = A × 2d / L</p>
 <tbody>
 <tr>
 <td>Geçiş bindirmesi</td>
-<td>g 0,5 → 0,15 m: <strong>%70 azalır</strong></td>
+<td>g 0,5 → 0,3 m: <strong>%40 azalır</strong></td>
 <td>aynı</td>
 </tr>
 <tr>
@@ -313,19 +314,38 @@ Kayıp₂ = geçiş sayısı × 2 × B × d / 10.000 = A × 2d / L</p>
 </table>
 <p>Örnekteki işletme için:</p>
 <ul>
-<li><a href="/tr/products/nova-2n/">Nova 2N</a> ile kayıp 10,3 → 8,5 ha (yıllık yaklaşık 6.500 ₺ tasarruf)</li>
-<li><a href="/tr/products/nova-200/">Nova 200</a> ile kayıp 10,3 → 1,8 ha (yıllık yaklaşık <strong>30.000 ₺</strong> tasarruf)</li>
+<li><a href="/tr/products/nova-2n/">Nova 2N</a> ile kayıp 10,3 → 9,3 ha (yıllık yaklaşık 3.600 ₺ tasarruf)</li>
+<li><a href="/tr/products/nova-200/">Nova 200</a> ile kayıp 10,3 → 2,6 ha (yıllık yaklaşık 27.800 ₺ tasarruf). Bu, her şeyin varsaydığımız gibi çalıştığı üst sınırdır</li>
 </ul>
-<p>Yani otomatik bölüm kontrolü bu işletmede kendini iki sezonda öder. 24 metreden geniş bomlarda ve daha düzensiz arazide süre kısalır.</p>
+<p>Sahada sonuç daha düşük olabilir. 21 tarlalık çalışmada otomatik bölüm kontrolü fazla uygulamayı yarıya indirmişti<sup id="fnref2:luck-a"><a class="footnote-ref" href="#fn:luck-a">1</a></sup>. Aynı oranla bu işletmenin tasarrufu yılda yaklaşık <strong>18.500 ₺</strong> olur; planınızı bu rakamla yapmak daha güvenlidir.</p>
+<p>Geri ödeme süresini bulmak için sistemin fiyatını yıllık tasarrufunuza bölün. Geniş bomda süre kısalır, küçük alanda uzar. 2006 tarihli bir ABD hesabında 243 hektarlık çiftlik zarar etti, başabaş noktası 486–729 hektar arasında çıktı<sup id="fnref:batte"><a class="footnote-ref" href="#fn:batte">4</a></sup>. Fiyatlar o günden beri değişti; hesabı kendi rakamlarınızla yapın.</p>
 <h2>Kendi rakamlarınızı nasıl bulursunuz?</h2>
 <ul>
 <li><strong>Bom genişliği ve geçiş uzunluğu:</strong> Makine ve tapu ölçüsünden.</li>
-<li><strong>Bindirme (g):</strong> Bir geçişte toprağa dökülen izlerin arasını metreyle ölçün; GPS'siz sürüşte 0,4–0,8 m normaldir.</li>
+<li><strong>Bindirme (g):</strong> Komşu iki geçişin ilaçlanan şeritlerinin üst üste bindiği genişliği metreyle ölçün; birkaç geçişin ortalamasını alın.</li>
 <li><strong>Gecikme (d):</strong> Tarla başında bölümü kapattığınız noktayı ve kenar şeridin bittiği yeri işaretleyin; aradaki mesafe.</li>
 <li><strong>Nozul debisi ve hedef doz:</strong> Doğru dozu tutturmak kaybı hesaplamanın ön koşuludur; <a href="/tr/tools/nozzle/">Nozul Hesaplayıcı</a> ile kontrol edin.</li>
-<li><strong>Kayıtlı kapsama alanı:</strong> Nova bilgisayarları işi bitirdiğinizde gerçek kapsanan alanı gösterir. Tapu alanıyla farkı, sizin gerçek bindirme oranınızdır. <a href="/tr/products/tim-app/">TIM APP</a> bu farkı her iş için raporlar.</li>
+<li><strong>Kayıtlı kapsama alanı:</strong> Nova bilgisayarları işi bitirdiğinizde ilaçlanan toplam alanı gösterir. Bunu tapu alanıyla değil, ölçülmüş tarla sınırıyla karşılaştırın; aradaki fark bindirmenizi gösterir. <a href="/tr/products/tim-app/">TIM APP</a> bu farkı her iş için raporlar.</li>
 </ul>
 <p>Otomatik bölüm kontrolünün nasıl çalıştığını daha önce <a href="/tr/blog/auto-section-control-savings/">bu yazıda</a> anlatmıştık. Pülverizatörünüze takılıp takılmayacağını ise <a href="/tr/blog/sprayer-gps-retrofit/">GPS retrofit rehberinde</a> bulabilirsiniz.</p>
+<h2>Kaynaklar</h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:luck-a">
+<p>Luck, J. D., Zandonadi, R. S., Luck, B. D., Shearer, S. A. (2010). Reducing Pesticide Over-Application with Map-Based Automatic Boom Section Control on Agricultural Sprayers. <em>Transactions of the ASABE</em>, 53(3), 685–690. <a href="https://doi.org/10.13031/2013.30060">doi.org/10.13031/2013.30060</a>&#160;<a class="footnote-backref" href="#fnref:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:luck-a" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:price">
+<p>Price, R. (2012). Field Efficiency Gains You Can Expect from a Guidance System (MF3069). Kansas State University. <a href="https://bookstore.ksre.ksu.edu/download/field-efficiency-gains-you-can-expect-from-a-guidance-system_MF3069">bookstore.ksre.ksu.edu</a>&#160;<a class="footnote-backref" href="#fnref:price" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:price" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:stombaugh">
+<p>Stombaugh, T. (2014). Technology to Improve Sprayer Accuracy. University of Kentucky Cooperative Extension. <a href="https://uknowledge.uky.edu/anr_reports/180">uknowledge.uky.edu/anr_reports/180</a>&#160;<a class="footnote-backref" href="#fnref:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:stombaugh" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:batte">
+<p>Batte, M. T., Ehsani, M. R. (2006). The economics of precision guidance with auto-boom control for farmer-owned agricultural sprayers. <em>Computers and Electronics in Agriculture</em>, 53(1), 28–44. <a href="https://doi.org/10.1016/j.compag.2006.03.004">doi.org/10.1016/j.compag.2006.03.004</a>&#160;<a class="footnote-backref" href="#fnref:batte" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
       </div>
 
       <div style="margin-top: var(--sp-12); padding-top: var(--sp-6); border-top: 1px solid var(--color-divider);">
@@ -514,12 +534,12 @@ Kayıp₂ = geçiş sayısı × 2 × B × d / 10.000 = A × 2d / L</p>
     </div>
   </div>
 </div>
-  <script src="/static/js/main.js?v=1798106170" defer></script>
-  <script src="/static/js/mc-forms.js?v=1798106170" defer></script>
-  <script src="/static/js/wa-ref.js?v=1798106170" defer></script>
-  <script src="/static/js/meta-pixel.js?v=1798106170" defer></script>
-  <script src="/static/js/cookie-consent.js?v=1798106170" defer></script>
-  <script src="/static/js/youtube-lite.js?v=1798106170" defer></script>
-  <script src="/static/js/catalog-modal.js?v=1798106170" defer></script>
+  <script src="/static/js/main.js?v=1798114339" defer></script>
+  <script src="/static/js/mc-forms.js?v=1798114339" defer></script>
+  <script src="/static/js/wa-ref.js?v=1798114339" defer></script>
+  <script src="/static/js/meta-pixel.js?v=1798114339" defer></script>
+  <script src="/static/js/cookie-consent.js?v=1798114339" defer></script>
+  <script src="/static/js/youtube-lite.js?v=1798114339" defer></script>
+  <script src="/static/js/catalog-modal.js?v=1798114339" defer></script>
 </body>
 </html>
