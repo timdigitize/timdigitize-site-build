@@ -9,10 +9,14 @@ $ErrorActionPreference = 'Stop'
 
 $Ops = 'C:\ProgramData\TimsanOps\site-deploy'
 $Script = Join-Path $Ops 'deploy-site.ps1'
-$Raw = 'https://raw.githubusercontent.com/timdigitize/timdigitize-site-build/main/ops/deploy-site.ps1'
+$Api = 'https://api.github.com/repos/timdigitize/timdigitize-site-build/contents/ops/deploy-site.ps1?ref=main'
+$TokenFile = 'C:\ProgramData\TimsanOps\github-token.txt'
+$headers = @{ 'User-Agent' = 'timsan-site-deploy'; 'Accept' = 'application/vnd.github.raw+json' }
+# Depo gizliyse once set-token.ps1 calistirilmali
+if (Test-Path $TokenFile) { $headers['Authorization'] = "Bearer $((Get-Content $TokenFile -Raw).Trim())" }
 
 New-Item -ItemType Directory -Force -Path $Ops | Out-Null
-Invoke-WebRequest -Uri $Raw -OutFile $Script -UseBasicParsing -Headers @{ 'User-Agent' = 'timsan-site-deploy' }
+Invoke-WebRequest -Uri $Api -OutFile $Script -UseBasicParsing -Headers $headers
 Write-Host "Indirildi: $Script"
 
 $taskName = 'Timsan-SiteDeploy'

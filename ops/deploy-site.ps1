@@ -3,7 +3,9 @@
 # Calistiran: zamanlanmis gorev "Timsan-SiteDeploy" (SYSTEM, 5 dakikada bir). Elle: powershell -File deploy-site.ps1 [-Force] [-DryRun]
 param(
     [switch]$Force,
-    [switch]$DryRun
+    [switch]$DryRun,
+    [switch]$CheckAccess,      # yalnizca GitHub erisimini dener; siteye dokunmaz
+    [string]$Repo = 'timdigitize/timdigitize-site-build'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -11,7 +13,9 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$Repo      = 'timdigitize/timdigitize-site-build'
+$Api       = "https://api.github.com/repos/$Repo"
+# Depo gizliyse okuma anahtari (set-token.ps1 yazar). Yoksa ya da gecersizse anahtarsiz denenir.
+$TokenFile = 'C:\ProgramData\TimsanOps\github-token.txt'
 $Branch    = 'main'
 $SiteRoot  = 'C:\inetpub\wwwroot\timdigitize-site'
 $Ops       = 'C:\ProgramData\TimsanOps\site-deploy'
@@ -31,10 +35,53 @@ function Log($msg) {
     Write-Host $line
 }
 
+$Token = if (Test-Path $TokenFile) { "$(Get-Content $TokenFile -Raw)".Trim() } else { '' }
+$script:TokenFailed = $false
+
+function Invoke-GitHub([string]$Uri, [string]$Accept = 'application/vnd.github+json', [string]$OutFile = '') {
+    $p = @{ Uri = $Uri; UseBasicParsing = $true; TimeoutSec = 300
+            Headers = @{ 'User-Agent' = 'timsan-site-deploy'; 'Accept' = $Accept } }
+    if ($OutFile) { $p.OutFile = $OutFile }
+    if ($Token -and -not $script:TokenFailed) {
+        $p.Headers['Authorization'] = "Bearer $Token"
+        try { return Invoke-WebRequest @p }
+        catch {
+            $script:TokenFailed = $true
+            Log "GitHub anahtariyla erisilemedi ($($_.Exception.Message)); anahtarsiz deneniyor. Suresi dolduysa set-token.ps1 ile yenileyin"
+            $p.Headers.Remove('Authorization')
+        }
+    }
+    Invoke-WebRequest @p
+}
+
+function Get-Text($Response) {
+    if ($Response.Content -is [byte[]]) { return [Text.Encoding]::UTF8.GetString($Response.Content) }
+    return [string]$Response.Content
+}
+
+function Get-ScriptText {
+    # Betigin son hali; once API, olmazsa (depo aciksa) eski adres: guncelleme yolu tek noktaya bagli kalmasin
+    try { $r = Invoke-GitHub "$Api/contents/ops/deploy-site.ps1?ref=$Branch" 'application/vnd.github.raw+json' }
+    catch { $r = Invoke-WebRequest -Uri "https://raw.githubusercontent.com/$Repo/$Branch/ops/deploy-site.ps1" -UseBasicParsing -TimeoutSec 30 }
+    return Get-Text $r
+}
+
 try {
-    $headers = @{ 'User-Agent' = 'timsan-site-deploy'; 'Accept' = 'application/vnd.github+json' }
-    $commit = Invoke-RestMethod -Uri "https://api.github.com/repos/$Repo/commits/$Branch" -Headers $headers -TimeoutSec 30
-    $sha = $commit.sha
+    # Yalniz surum numarasi istenir: tam yanit buyuk yayinlarda PowerShell 5'in JSON sinirini asabilir
+    $sha = (Get-Text (Invoke-GitHub "$Api/commits/$Branch" 'application/vnd.github.sha')).Trim()
+    if ($sha -notmatch '^[0-9a-f]{40}$') { throw 'GitHub surum bilgisi okunamadi' }
+
+    if ($CheckAccess) {
+        $zip = Join-Path $Ops ('erisim-' + $PID + '.zip')
+        try {
+            Invoke-GitHub "$Api/zipball/$sha" -OutFile $zip | Out-Null
+            $mb = [Math]::Round((Get-Item $zip).Length / 1MB, 1)
+        } finally { Remove-Item $zip -Force -ErrorAction SilentlyContinue }
+        $how = if ($Token -and -not $script:TokenFailed) { 'anahtarla' } else { 'ANAHTARSIZ' }
+        Log "Erisim denemesi: $Repo $($sha.Substring(0, 7)), $mb MB indirildi, $how"
+        if ($Token -and $script:TokenFailed) { exit 1 }
+        exit 0
+    }
     $current = if (Test-Path $StateFile) { (Get-Content $StateFile -Raw).Trim() } else { '' }
 
     if (-not $Force -and $sha -eq $current) {
@@ -45,8 +92,7 @@ try {
 
     # Betik kendini gunceller (bir sonraki calismada devreye girer)
     try {
-        $selfUrl = "https://raw.githubusercontent.com/$Repo/$Branch/ops/deploy-site.ps1"
-        $latest = (Invoke-WebRequest -Uri $selfUrl -UseBasicParsing -Headers $headers -TimeoutSec 30).Content
+        $latest = Get-ScriptText
         $mine = Get-Content $PSCommandPath -Raw
         if ($latest -and $latest.Length -gt 1000 -and $latest.Trim() -ne $mine.Trim()) {
             [IO.File]::WriteAllText($PSCommandPath, $latest, (New-Object Text.UTF8Encoding $false))
@@ -60,9 +106,9 @@ try {
     New-Item -ItemType Directory -Force -Path $work | Out-Null
     $zip = Join-Path $work 'site.zip'
 
-    Invoke-WebRequest -Uri "https://codeload.github.com/$Repo/zip/refs/heads/$Branch" -OutFile $zip -Headers @{ 'User-Agent' = 'timsan-site-deploy' } -TimeoutSec 300
+    Invoke-GitHub "$Api/zipball/$sha" -OutFile $zip | Out-Null
     Expand-Archive -Path $zip -DestinationPath $work -Force
-    $src = Get-ChildItem -Path $work -Directory | Where-Object { $_.Name -like 'timdigitize-site-build-*' } | Select-Object -First 1
+    $src = Get-ChildItem -Path $work -Directory | Where-Object { $_.Name -like '*timdigitize-site-build-*' } | Select-Object -First 1
     if (-not $src) { throw 'Zip icinde site klasoru bulunamadi' }
     $srcPath = $src.FullName
 

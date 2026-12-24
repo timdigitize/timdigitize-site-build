@@ -27,3 +27,18 @@ Geri almak için: yedek klasörünü `robocopy <yedek> C:\inetpub\wwwroot\timdig
 ve `current-sha.txt` dosyasını silin.
 
 Sunucuya özel ve depoda olmayan dosyalar korunur: `capi.ashx`, `App_Data\`, `.well-known\`.
+
+## Depo gizliyken: okuma anahtarı
+
+Depo gizliyse sunucu, `C:\ProgramData\TimsanOps\github-token.txt` içindeki salt okunur anahtarla indirir
+(iki site aynı anahtarı kullanır). Anahtar yoksa anahtarsız denenir; bu yalnızca depo açıkken çalışır.
+
+1. GitHub → Settings → Developer settings → Fine-grained tokens: Resource owner `timdigitize`, yalnızca
+   `timdigitize-site-build` ve `timsantarim-site-build`, **Contents: Read-only**.
+2. Sunucuda yönetici PowerShell: `ops/set-token.ps1` dosyasını kopyalayıp
+   `powershell -ExecutionPolicy Bypass -File set-token.ps1` çalıştırın ve anahtarı yapıştırın. Betik iki sitenin
+   erişimini dener; sonunda `TAMAM` yazmalı. (Anahtarda büyük harf ve `_` var: Kurtarma Konsolu yerine Uzak Masaüstü kullanın.)
+3. Yalnızca erişimi denemek için: `deploy-site.ps1 -CheckAccess` (siteye dokunmaz).
+
+Anahtarın süresi dolunca 1. ve 2. adım tekrarlanır. Yayın 15 dakikada canlıya çıkmazsa kaynak depodaki GitHub Actions
+işi "Canlida dogrula" adımında hata verir.
